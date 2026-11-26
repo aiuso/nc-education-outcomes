@@ -1,0 +1,29 @@
+trade_id,trade_label,trade_group,cip4,primary_credlev,soc_code,cip4_shared_with,cip4_note
+electrician,Electrician / electrical systems,Construction and mechanical trades,4603,1,47-2111,lineworker,CIP 46.03 also covers lineworker (46.0303) programs
+lineworker,Electrical lineworker,Construction and mechanical trades,4603,1,49-9051,electrician,"Same CIP as electrician; most NC lineworker training is non-credit, so Scorecard barely sees it"
+hvac,"HVAC / air conditioning, heating and refrigeration",Construction and mechanical trades,4702,1,49-9021,,
+plumbing,Plumbing,Construction and mechanical trades,4605,1,47-2152,,
+carpentry,Carpentry,Construction and mechanical trades,4602,1,47-2031,,
+welding,Welding,Construction and mechanical trades,4805,1,51-4121,machining,CIP 48.05 pools welding (48.0508) with machining (48.0501) and other metal work
+machining,Machining / CNC,Construction and mechanical trades,4805,1,51-4041,welding,CIP 48.05 pools machining with welding
+auto_tech,Automotive technology,Construction and mechanical trades,4706,1,49-3023,diesel,CIP 47.06 pools automotive (47.0604) with diesel (47.0605) and collision repair
+diesel,Diesel and heavy equipment,Construction and mechanical trades,4706,1,49-3031,auto_tech,CIP 47.06 pools diesel with automotive
+industrial_maint,Industrial maintenance / mechatronics,Construction and mechanical trades,4703,1,49-9041,,Some NC mechatronics programs report under CIP 15.04 instead
+electronics_tech,Electrical / electronics engineering technology,Construction and mechanical trades,1503,2,17-3023,,
+cdl,Truck driving (CDL),Transportation,4902,1,53-3032,,Most NC CDL training is non-credit continuing education and is not in Scorecard
+lpn,Practical nursing (LPN),Health care,5139,1,29-2061,,CIP 51.39 also includes nursing assistant (51.3902) programs
+adn_rn,Registered nurse (associate degree),Health care,5138,2,29-1141,,Compare with the BSN (CIP 51.38 bachelor's)
+rad_tech,Radiography / radiologic technology,Health care,5109,2,29-2034,"sonography, respiratory, surgical_tech, paramedic","CIP 51.09 pools radiography, sonography, respiratory therapy, surgical tech, EMT/paramedic and others: Scorecard cannot separate them"
+sonography,Diagnostic medical sonography,Health care,5109,2,29-2032,"rad_tech, respiratory, surgical_tech, paramedic",CIP 51.09 pooled (see rad_tech)
+respiratory,Respiratory therapy,Health care,5109,2,29-1126,"rad_tech, sonography, surgical_tech, paramedic",CIP 51.09 pooled (see rad_tech)
+surgical_tech,Surgical technology,Health care,5109,1,29-2055,"rad_tech, sonography, respiratory, paramedic",CIP 51.09 pooled (see rad_tech)
+paramedic,EMT / paramedic,Health care,5109,2,29-2043,"rad_tech, sonography, respiratory, surgical_tech",CIP 51.09 pooled (see rad_tech); EMT basic training is mostly non-credit
+dental_hygiene,Dental hygiene,Health care,5106,2,29-1292,dental_assisting,CIP 51.06 pools dental hygiene (51.0602) with dental assisting (51.0601); hygiene is the associate-degree program
+dental_assisting,Dental assisting,Health care,5106,1,31-9091,dental_hygiene,CIP 51.06 pooled; assisting is the certificate/diploma program
+medical_assisting,Medical assisting,Health care,5108,1,31-9092,pta,"CIP 51.08 pools medical assisting, physical therapist assistant, pharmacy tech and others"
+pta,Physical therapist assistant,Health care,5108,2,31-2021,medical_assisting,CIP 51.08 pooled (see medical_assisting)
+mlt,Medical laboratory technology,Health care,5110,2,29-2010,,
+cosmetology,Cosmetology,Personal service,1204,1,39-5012,,
+culinary,Culinary arts,Personal service,1205,1,35-1011,,
+law_enforcement,Law enforcement (criminal justice / BLET),Protective service,4301,2,33-3051,,BLET certification is mostly non-credit; CIP 43.01 here is mainly criminal justice technology
+firefighting,Fire protection,Protective service,4302,2,33-2011,,

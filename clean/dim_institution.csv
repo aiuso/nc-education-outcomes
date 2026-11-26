@@ -1,0 +1,290 @@
+unitid,opeid6,name,city,county,sector,level,degree_granting,carnegie_basic_2021,hbcu,system_name,latitude,longitude,first_year,last_year,source
+188836,-00000,AMERICAN INSTITUTE OF APPLIED SCIENCE,YOUNGSVILLE,,for-profit,less-than-2-year,False,,False,,,,2002,2002,ipeds_hd
+197814,002917,College of the Albemarle,Elizabeth City,Pasquotank County,NCCCS,2-year,True,3,False,North Carolina Community College System,36.324885,-76.219765,2002,2024,ipeds_hd
+197832,013039,The Art Institute of Charlotte,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,Education Management Corporation,35.181837,-80.927507,2002,2018,ipeds_hd
+197850,007985,South Piedmont Community College,Polkton,Anson County,NCCCS,2-year,True,3,False,,35.000312,-80.211087,2002,2024,ipeds_hd
+197869,002906,Appalachian State University,Boone,Watauga County,UNC System,4-year,True,18,False,University of North Carolina,36.215536,-81.680583,2002,2024,ipeds_hd
+197878,041203,Asheboro Beauty School of Randolph,Asheboro,Randolph County,for-profit,less-than-2-year,False,,False,,35.697609,-79.815598,2008,2009,ipeds_hd
+197887,004033,Asheville-Buncombe Technical Community College,Asheville,Buncombe County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.570439,-82.554826,2002,2024,ipeds_hd
+197902,022863,Carolina Beauty College 3,Durham,Durham County,for-profit,less-than-2-year,False,,False,,36.068032,-78.907273,2002,2009,ipeds_hd
+197911,002908,Barton College,Wilson,Wilson County,private nonprofit,4-year,True,22,False,,35.734376,-77.913867,2002,2024,ipeds_hd
+197948,002909,Barber-Scotia College,Concord,,private nonprofit,4-year,True,,True,,,,2002,2005,ipeds_hd
+197957,022863,Carolina Beauty College 20,Winston Salem,Forsyth County,for-profit,less-than-2-year,False,,False,,36.15223,-80.283188,2002,2009,ipeds_hd
+197966,008558,Beaufort County Community College,Washington,Beaufort County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.533587,-76.96535,2002,2024,ipeds_hd
+197984,002910,Belmont Abbey College,Belmont,Gaston County,private nonprofit,4-year,True,22,False,,35.260651,-81.041315,2002,2024,ipeds_hd
+197993,002911,Bennett College,Greensboro,Guilford County,private nonprofit,4-year,True,21,True,,36.067531,-79.77998,2002,2024,ipeds_hd
+198011,007987,Bladen Community College,Dublin,Bladen County,NCCCS,2-year,True,9,False,North Carolina Community College System,34.644691,-78.731119,2002,2024,ipeds_hd
+198039,009684,Blue Ridge Community College,Flat Rock,Henderson County,NCCCS,2-year,True,3,False,North Carolina Community College System,35.30804,-82.425544,2002,2024,ipeds_hd
+198066,002912,Brevard College,Brevard,Transylvania County,private nonprofit,4-year,True,22,False,,35.236763,-82.729494,2002,2024,ipeds_hd
+198075,007814,Brookstone College-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.327013,-80.740616,2002,2015,ipeds_hd
+198084,021707,Brunswick Community College,Bolivia,Brunswick County,NCCCS,2-year,True,2,False,North Carolina Community College System,34.038973,-78.22979,2002,2024,ipeds_hd
+198109,006477,Cabarrus College of Health Sciences,Concord,Cabarrus County,private nonprofit,4-year,True,26,False,,35.440038,-80.600824,2002,2024,ipeds_hd
+198118,004835,Caldwell Community College and Technical Institute,Hudson,Caldwell County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.854604,-81.484148,2002,2024,ipeds_hd
+198136,002913,Campbell University,Buies Creek,Harnett County,private nonprofit,4-year,True,17,False,,35.409149,-78.738238,2002,2024,ipeds_hd
+198154,005320,Cape Fear Community College,Wilmington,New Hanover County,NCCCS,2-year,True,1,False,North Carolina Community College System,34.240624,-77.948306,2002,2024,ipeds_hd
+198190,041013,Carolina School of Broadcasting,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,-2,False,,35.255857,-80.983976,2008,2021,ipeds_hd
+198206,008081,Carteret Community College,Morehead City,Carteret County,NCCCS,2-year,True,4,False,North Carolina Community College System,34.723681,-76.755538,2002,2024,ipeds_hd
+198215,002914,Catawba College,Salisbury,Rowan County,private nonprofit,4-year,True,22,False,,35.691443,-80.482751,2002,2024,ipeds_hd
+198233,005318,Catawba Valley Community College,Hickory,Catawba County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.699732,-81.28792,2002,2024,ipeds_hd
+198242,010264,South College-Asheville,Asheville,Buncombe County,for-profit,4-year,True,,False,,35.55373,-82.518811,2002,2016,ipeds_hd
+198251,005449,Central Carolina Community College,Sanford,Lee County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.471864,-79.143553,2002,2024,ipeds_hd
+198260,002915,Central Piedmont Community College,Charlotte,Mecklenburg County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.217774,-80.829796,2002,2024,ipeds_hd
+198303,002916,Chowan University,Murfreesboro,Hertford County,private nonprofit,4-year,True,22,False,,36.436258,-77.099141,2002,2024,ipeds_hd
+198321,008082,Cleveland Community College,Shelby,Cleveland County,NCCCS,2-year,True,5,False,North Carolina Community College System,35.279833,-81.492856,2002,2024,ipeds_hd
+198330,005316,Coastal Carolina Community College,Jacksonville,Onslow County,NCCCS,2-year,True,4,False,North Carolina Community College System,34.771687,-77.384785,2002,2024,ipeds_hd
+198349,022863,CAROLINA BEAUTY COLLEGE 2,HIGH POINT,,for-profit,less-than-2-year,False,,False,,,,2002,2003,ipeds_hd
+198367,006799,Craven Community College,New Bern,Craven County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.111516,-77.102232,2002,2024,ipeds_hd
+198376,002919,Davidson-Davie Community College,Thomasville,Davidson County,NCCCS,2-year,True,5,False,North Carolina Community College System,35.865471,-80.181868,2002,2024,ipeds_hd
+198385,002918,Davidson College,Davidson,Mecklenburg County,private nonprofit,4-year,True,21,False,,35.499767,-80.843979,2002,2024,ipeds_hd
+198419,002920,Duke University,Durham,Durham County,private nonprofit,4-year,True,15,False,,36.001135,-78.937624,2002,2024,ipeds_hd
+198455,005448,Durham Technical Community College,Durham,Durham County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.974768,-78.8817,2002,2024,ipeds_hd
+198464,002923,East Carolina University,Greenville,Pitt County,UNC System,4-year,True,16,False,University of North Carolina,35.607186,-77.368291,2002,2024,ipeds_hd
+198491,008855,Edgecombe Community College,Tarboro,Edgecombe County,NCCCS,2-year,True,8,False,North Carolina Community College System,35.879867,-77.571786,2002,2024,ipeds_hd
+198507,002926,Elizabeth City State University,Elizabeth City,Pasquotank County,UNC System,4-year,True,22,True,University of North Carolina,36.277978,-76.214041,2002,2024,ipeds_hd
+198516,002927,Elon University,Elon,Alamance County,private nonprofit,4-year,True,17,False,,36.104148,-79.50344,2002,2024,ipeds_hd
+198525,022104,Fayetteville Beauty College,Fayetteville,Cumberland County,for-profit,less-than-2-year,False,,False,Leahcim Inc.,35.07681,-78.937041,2002,2015,ipeds_hd
+198534,007640,Fayetteville Technical Community College,Fayetteville,Cumberland County,NCCCS,2-year,True,5,False,North Carolina Community College System,35.068851,-78.92658,2002,2024,ipeds_hd
+198543,002928,Fayetteville State University,Fayetteville,Cumberland County,UNC System,4-year,True,19,True,University of North Carolina,35.073641,-78.891696,2002,2024,ipeds_hd
+198552,005317,Forsyth Technical Community College,Winston-Salem,Forsyth County,NCCCS,2-year,True,4,False,North Carolina Community College System,36.06854,-80.272215,2002,2024,ipeds_hd
+198561,002929,Gardner-Webb University,Boiling Springs,Cleveland County,private nonprofit,4-year,True,17,False,,35.24732,-81.668141,2002,2024,ipeds_hd
+198570,002973,Gaston College,Dallas,Gaston County,NCCCS,2-year,True,4,False,North Carolina Community College System,35.312048,-81.18852,2002,2024,ipeds_hd
+198589,022863,Carolina Beauty College 8,Greensboro,Guilford County,for-profit,less-than-2-year,False,,False,,36.087593,-79.759507,2002,2009,ipeds_hd
+198598,002930,Greensboro College,Greensboro,Guilford County,private nonprofit,4-year,True,20,False,,36.071082,-79.800232,2002,2024,ipeds_hd
+198613,002931,Guilford College,Greensboro,Guilford County,private nonprofit,4-year,True,21,False,,36.094233,-79.887737,2002,2024,ipeds_hd
+198622,004838,Guilford Technical Community College,Jamestown,Guilford County,NCCCS,2-year,True,4,False,North Carolina Community College System,35.99846,-79.92062,2002,2024,ipeds_hd
+198631,022387,Hairstyling Institute of Charlotte Inc,Charlotte,"Mecklenburg County, NC",for-profit,less-than-2-year,False,,False,,35.214449,-80.833464,2002,2011,ipeds_hd
+198640,007986,Halifax Community College,Weldon,Halifax County,NCCCS,2-year,True,6,False,North Carolina Community College System,36.427712,-77.617681,2002,2024,ipeds_hd
+198668,008083,Haywood Community College,Clyde,Haywood County,NCCCS,2-year,True,5,False,North Carolina Community College System,35.525905,-82.927918,2002,2024,ipeds_hd
+198677,030893,Heritage Bible College,Dunn,Harnett County,private nonprofit,4-year,True,24,False,,35.307368,-78.664393,2002,2024,ipeds_hd
+198695,002933,High Point University,High Point,Guilford County,private nonprofit,4-year,True,22,False,,35.972035,-79.994675,2002,2024,ipeds_hd
+198710,002934,Isothermal Community College,Spindale,Rutherford County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.336728,-81.911857,2002,2024,ipeds_hd
+198729,007687,James Sprunt Community College,Kenansville,Duplin County,NCCCS,2-year,True,2,False,North Carolina Community College System,34.946802,-77.977639,2002,2024,ipeds_hd
+198747,002935,John Wesley University,High Point,Guilford County,private nonprofit,4-year,True,,False,,35.994259,-79.998419,2002,2018,ipeds_hd
+198756,002936,Johnson C Smith University,Charlotte,Mecklenburg County,private nonprofit,4-year,True,21,True,,35.243033,-80.857251,2002,2024,ipeds_hd
+198774,009336,Johnston Community College,Smithfield,Johnston County,NCCCS,2-year,True,5,False,North Carolina Community College System,35.501418,-78.332293,2002,2024,ipeds_hd
+198808,002939,Lees-McRae College,Banner Elk,Avery County,private nonprofit,4-year,True,22,False,,36.162477,-81.873371,2002,2024,ipeds_hd
+198817,002940,Lenoir Community College,Kinston,Lenoir County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.234405,-77.571532,2002,2024,ipeds_hd
+198835,002941,Lenoir-Rhyne University,Hickory,Catawba County,private nonprofit,4-year,True,18,False,,35.739968,-81.327598,2002,2024,ipeds_hd
+198844,011926,Leons Beauty School Inc,Greensboro,Guilford County,for-profit,less-than-2-year,False,-2,False,,36.057646,-79.8228,2002,2024,ipeds_hd
+198862,002942,Livingstone College,Salisbury,Rowan County,private nonprofit,4-year,True,22,True,,35.670877,-80.483956,2002,2024,ipeds_hd
+198871,002943,Louisburg College,Louisburg,Franklin County,private nonprofit,2-year,True,1,False,,36.105035,-78.29898,2002,2024,ipeds_hd
+198899,002944,Mars Hill University,Mars Hill,Madison County,private nonprofit,4-year,True,22,False,,35.82752,-82.551827,2002,2024,ipeds_hd
+198905,007988,Martin Community College,Williamston,Martin County,NCCCS,2-year,True,3,False,North Carolina Community College System,35.836304,-77.094913,2002,2024,ipeds_hd
+198914,011197,Mayland Community College,Spruce Pine,Avery County,NCCCS,2-year,True,6,False,,35.934475,-82.016988,2002,2024,ipeds_hd
+198923,008085,McDowell Technical Community College,Marion,McDowell County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.656254,-81.96208,2002,2024,ipeds_hd
+198941,006478,Mercy School of Nursing,Charlotte,Mecklenburg County,NCCCS,2-year,False,,False,Carolinas HealthCare System,35.200295,-80.838535,2002,2017,ipeds_hd
+198950,002945,Meredith College,Raleigh,Wake County,private nonprofit,4-year,True,21,False,,35.799351,-78.689995,2002,2024,ipeds_hd
+198969,002946,Methodist University,Fayetteville,Cumberland County,private nonprofit,4-year,True,20,False,,35.135058,-78.874426,2002,2024,ipeds_hd
+198978,023068,Miller-Motte College-Wilmington,Wilmington,New Hanover County,for-profit,4-year,True,23,False,STVT-AAI Education Inc.,34.242761,-77.882359,2002,2024,ipeds_hd
+198987,002947,Mitchell Community College,Statesville,Iredell County,NCCCS,2-year,True,3,False,North Carolina Community College System,35.782814,-80.894083,2002,2024,ipeds_hd
+198996,022279,Mitchells Hairstyling Academy-Greenville,Greenville,Pitt,for-profit,less-than-2-year,False,,False,,35.58751,-77.373092,2002,2014,ipeds_hd
+199005,020565,Mitchells Academy,Raleigh,Wake County,for-profit,less-than-2-year,False,-2,False,,35.764652,-78.742438,2002,2024,ipeds_hd
+199014,041157,Regina's College of Beauty-Monroe,Monroe,Union County,for-profit,less-than-2-year,False,,False,,34.991683,-80.543805,2002,2016,ipeds_hd
+199023,008087,Montgomery Community College,Troy,Montgomery County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.367107,-79.870005,2002,2024,ipeds_hd
+199032,002948,Montreat College,Montreat,Buncombe County,private nonprofit,4-year,True,22,False,,35.646577,-82.2976,2002,2024,ipeds_hd
+199069,002949,University of Mount Olive,Mount Olive,Wayne County,private nonprofit,4-year,True,20,False,,35.208166,-78.069388,2002,2024,ipeds_hd
+199078,022050,College of Wilmington,Wilmington,New Hanover County,for-profit,less-than-2-year,False,-2,False,Aveda Institute,34.21396,-77.906111,2002,2024,ipeds_hd
+199087,008557,Nash Community College,Rocky Mount,Nash County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.976823,-77.898348,2002,2024,ipeds_hd
+199096,022863,CAROLINA BEAUTY COLLEGE 15,SALISBURY,,for-profit,less-than-2-year,False,,False,,,,2002,2003,ipeds_hd
+199102,002905,North Carolina A & T State University,Greensboro,Guilford County,UNC System,4-year,True,16,True,University of North Carolina,36.07282,-79.773375,2002,2024,ipeds_hd
+199111,002907,University of North Carolina Asheville,Asheville,Buncombe County,UNC System,4-year,True,21,False,University of North Carolina,35.617068,-82.565392,2002,2024,ipeds_hd
+199120,002974,University of North Carolina at Chapel Hill,Chapel Hill,Orange County,UNC System,4-year,True,15,False,University of North Carolina,35.911769,-79.050969,2002,2024,ipeds_hd
+199139,002975,University of North Carolina at Charlotte,Charlotte,Mecklenburg County,UNC System,4-year,True,16,False,University of North Carolina,35.306022,-80.730919,2002,2024,ipeds_hd
+199148,002976,University of North Carolina at Greensboro,Greensboro,Guilford County,UNC System,4-year,True,16,False,University of North Carolina,36.068236,-79.809414,2002,2024,ipeds_hd
+199157,002950,North Carolina Central University,Durham,Durham County,UNC System,4-year,True,18,True,University of North Carolina,35.974237,-78.898602,2002,2024,ipeds_hd
+199175,002971,University of North Carolina System,Raleigh,Wake County,administrative unit,4-year,True,-2,False,University of North Carolina,35.777491,-78.645908,2002,2024,ipeds_hd
+199184,003981,University of North Carolina School of the Arts,Winston Salem,Forsyth County,UNC System,4-year,True,30,False,University of North Carolina,36.076183,-80.235672,2002,2024,ipeds_hd
+199193,002972,North Carolina State University at Raleigh,Raleigh,Wake County,UNC System,4-year,True,15,False,University of North Carolina,35.785111,-78.674517,2002,2024,ipeds_hd
+199209,002951,North Carolina Wesleyan University,Rocky Mount,Nash County,private nonprofit,4-year,True,22,False,,36.019665,-77.773982,2002,2024,ipeds_hd
+199218,002984,University of North Carolina Wilmington,Wilmington,New Hanover County,UNC System,4-year,True,16,False,University of North Carolina,34.225223,-77.875527,2002,2024,ipeds_hd
+199263,007031,Pamlico Community College,Grantsboro,Pamlico County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.068398,-76.83372,2002,2024,ipeds_hd
+199272,002953,William Peace University,Raleigh,Wake County,private nonprofit,4-year,True,22,False,,35.789139,-78.637697,2002,2024,ipeds_hd
+199281,002954,University of North Carolina at Pembroke,Pembroke,Robeson County,UNC System,4-year,True,18,False,University of North Carolina,34.688313,-79.200347,2002,2024,ipeds_hd
+199306,002955,Pfeiffer University,Misenheimer,Stanly County,private nonprofit,4-year,True,19,False,,35.484696,-80.283168,2002,2024,ipeds_hd
+199315,002956,Piedmont International University,Winston-Salem,Forsyth County,private nonprofit,4-year,True,,False,,36.088839,-80.249121,2002,2016,ipeds_hd
+199324,009646,Piedmont Community College,Roxboro,Person County,NCCCS,2-year,True,6,False,North Carolina Community College System,36.431674,-78.980607,2002,2024,ipeds_hd
+199333,004062,Pitt Community College,Winterville,Pitt County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.550591,-77.407203,2002,2024,ipeds_hd
+199351,006482,Presbyterian Hospital School of Nursing,Charlotte,,private nonprofit,2-year,False,,False,,,,2002,2006,ipeds_hd
+199412,002957,Queens University of Charlotte,Charlotte,Mecklenburg County,private nonprofit,4-year,True,18,False,,35.189051,-80.833509,2002,2024,ipeds_hd
+199421,005447,Randolph Community College,Asheboro,Randolph County,NCCCS,2-year,True,2,False,North Carolina Community College System,35.672814,-79.828538,2002,2024,ipeds_hd
+199449,005464,Richmond Community College,Hamlet,Richmond County,NCCCS,2-year,True,5,False,North Carolina Community College System,34.905252,-79.70964,2002,2024,ipeds_hd
+199458,022809,Mid-Atlantic Christian University,Elizabeth City,Pasquotank County,private nonprofit,4-year,True,22,False,,36.303812,-76.216483,2002,2024,ipeds_hd
+199467,008613,Roanoke-Chowan Community College,Ahoskie,Hertford County,NCCCS,2-year,True,1,False,North Carolina Community College System,36.324827,-77.023662,2002,2024,ipeds_hd
+199476,008612,Robeson Community College,Lumberton,Robeson County,NCCCS,2-year,True,7,False,North Carolina Community College System,34.675194,-79.00664,2002,2024,ipeds_hd
+199485,002958,Rockingham Community College,Wentworth,Rockingham County,NCCCS,2-year,True,5,False,North Carolina Community College System,36.388682,-79.758353,2002,2024,ipeds_hd
+199494,005754,Rowan-Cabarrus Community College,Salisbury,Rowan County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.639388,-80.48181,2002,2024,ipeds_hd
+199582,002968,Saint Augustine's University,Raleigh,Wake County,private nonprofit,4-year,True,22,True,,35.785468,-78.621301,2002,2024,ipeds_hd
+199607,002960,Salem College,Winston-Salem,Forsyth County,private nonprofit,4-year,True,21,False,,36.086271,-80.241297,2002,2024,ipeds_hd
+199625,007892,Sampson Community College,Clinton,Sampson County,NCCCS,2-year,True,6,False,,34.99046,-78.36006,2002,2024,ipeds_hd
+199634,002961,Sandhills Community College,Pinehurst,Moore County,NCCCS,2-year,True,4,False,North Carolina Community College System,35.220086,-79.40635,2002,2024,ipeds_hd
+199643,002962,Shaw University,Raleigh,Wake County,private nonprofit,4-year,True,22,True,,35.771181,-78.637693,2002,2024,ipeds_hd
+199670,042276,Sherrill's University of Barber & Cosmetology,Raleigh,Wake County,for-profit,less-than-2-year,False,,False,,35.79744,-78.585797,2014,2019,ipeds_hd
+199689,011799,Paul Mitchell the School-Fayetteville,Fayetteville,Cumberland County,for-profit,less-than-2-year,False,-2,False,Paul Mitchell Advanced Education,35.070011,-78.957673,2002,2024,ipeds_hd
+199698,001540,St. Andrews University,Laurinburg,Scotland County,private nonprofit,4-year,True,22,False,,34.74563,-79.478567,2002,2024,ipeds_hd
+199713,009459,Empire Beauty School-Matthews,Matthews,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.119797,-80.700592,2002,2016,ipeds_hd
+199722,002964,Southeastern Community College,Whiteville,Columbus County,NCCCS,2-year,True,5,False,North Carolina Community College System,34.331749,-78.783365,2002,2024,ipeds_hd
+199731,008466,Southwestern Community College,Sylva,Jackson County,NCCCS,2-year,True,5,False,North Carolina Community College System,35.348575,-83.207129,2002,2024,ipeds_hd
+199740,011194,Stanly Community College,Albemarle,Stanly County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.339895,-80.236303,2002,2024,ipeds_hd
+199759,002963,Southeastern Baptist Theological Seminary,Wake Forest,Wake County,private nonprofit,4-year,True,17,False,,35.981858,-78.513755,2002,2024,ipeds_hd
+199768,002970,Surry Community College,Dobson,Surry County,NCCCS,2-year,True,6,False,North Carolina Community College System,36.384334,-80.716834,2002,2024,ipeds_hd
+199786,005463,Alamance Community College,Graham,Alamance County,NCCCS,2-year,True,6,False,North Carolina Community College System,36.066683,-79.357657,2002,2024,ipeds_hd
+199795,009430,Tri-County Community College,Murphy,Cherokee County,NCCCS,2-year,True,3,False,North Carolina Community College System,35.067021,-83.966476,2002,2024,ipeds_hd
+199838,009903,Vance-Granville Community College,Henderson,Vance County,NCCCS,2-year,True,6,False,North Carolina Community College System,36.323887,-78.487651,2002,2024,ipeds_hd
+199847,002978,Wake Forest University,Winston-Salem,Forsyth County,private nonprofit,4-year,True,16,False,,36.133609,-80.277446,2002,2024,ipeds_hd
+199856,004844,Wake Technical Community College,Raleigh,Wake County,NCCCS,2-year,True,1,False,North Carolina Community College System,35.650151,-78.706126,2002,2024,ipeds_hd
+199865,002979,Warren Wilson College,Swannanoa,Buncombe County,private nonprofit,4-year,True,21,False,,35.610328,-82.442619,2002,2024,ipeds_hd
+199883,006483,Watts College of Nursing,Durham,Durham County,private nonprofit,4-year,True,-2,False,,36.027649,-78.9413,2002,2024,ipeds_hd
+199892,002980,Wayne Community College,Goldsboro,Wayne County,NCCCS,2-year,True,4,False,North Carolina Community College System,35.403079,-77.945873,2002,2024,ipeds_hd
+199908,002982,Western Piedmont Community College,Morganton,Burke County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.722876,-81.687345,2002,2024,ipeds_hd
+199926,002983,Wilkes Community College,Wilkesboro,Wilkes County,NCCCS,2-year,True,5,False,North Carolina Community College System,36.136617,-81.182994,2002,2024,ipeds_hd
+199935,-00000,WRMC SCHOOL RADIOLOGIC TECHNOLOGY,NORTH WILKESBORO,,NCCCS,2-year,False,,False,,,,2002,2003,ipeds_hd
+199953,004845,Wilson Community College,Wilson,Wilson County,NCCCS,2-year,True,6,False,North Carolina Community College System,35.730114,-77.895663,2002,2024,ipeds_hd
+199962,002985,Wingate University,Wingate,Union County,private nonprofit,4-year,True,17,False,,34.986064,-80.44305,2002,2024,ipeds_hd
+199971,035703,Carolina Christian College,Winston Salem,Forsyth County,private nonprofit,4-year,True,24,False,,36.146168,-80.256252,2002,2024,ipeds_hd
+199980,030095,Winston Salem Barber School,Winston-Salem,Forsyth County,for-profit,less-than-2-year,False,-2,False,,36.067155,-80.260541,2002,2024,ipeds_hd
+199999,002986,Winston-Salem State University,Winston-Salem,Forsyth County,UNC System,4-year,True,17,True,University of North Carolina,36.089554,-80.225033,2002,2024,ipeds_hd
+200004,002981,Western Carolina University,Cullowhee,Jackson County,UNC System,4-year,True,17,False,University of North Carolina,35.308979,-83.186258,2002,2024,ipeds_hd
+221856,003524,Tennessee Temple University,Winston Salem,Hamilton County,private nonprofit,4-year,True,,False,,35.032456,-85.27742,2015,2015,ipeds_hd
+233602,042740,Southeastern Free Will Baptist Bible College,Wendell,Wake County,private nonprofit,4-year,True,24,False,,35.80023,-78.4164,2019,2024,ipeds_hd
+368203,022863,Carolina Beauty College 4,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.258736,-80.783616,2002,2009,ipeds_hd
+374440,022278,Mitchells Hairstyling Academy-Goldsboro,Goldsboro,Wayne County,for-profit,less-than-2-year,False,,False,Mitchell's Hair Styling Inc.,35.385225,-77.94802,2002,2016,ipeds_hd
+374495,012446,Universal College of Beauty,Charlotte,,for-profit,less-than-2-year,False,,False,,,,2002,2006,ipeds_hd
+381644,007814,Brookstone College-Greensboro,Greensboro,Guilford County,for-profit,less-than-2-year,False,,False,,36.077073,-79.959661,2002,2015,ipeds_hd
+382504,002937,King's College,Charlotte,Mecklenburg County,for-profit,2-year,True,,False,Bradford Schools Inc.,35.213399,-80.822283,2002,2018,ipeds_hd
+383251,030644,Regency Beauty Institute-Winston-Salem,Winston-Salem,Forsyth County,for-profit,less-than-2-year,False,,False,,36.064081,-80.303195,2002,2016,ipeds_hd
+408163,025606,Pinnacle Institute of Cosmetology,Mooresville,Iredell County,for-profit,less-than-2-year,False,-2,False,,35.596894,-80.816426,2003,2024,ipeds_hd
+409528,022792,DUDLEY COSMETOLOGY UNIVERSITY,KERNERSVILLE,,for-profit,less-than-2-year,False,,False,,,,2002,2002,ipeds_hd
+413972,020565,Mitchells Academy,Raleigh,Wake County,for-profit,less-than-2-year,False,-2,False,,35.764652,-78.742438,2002,2023,ipeds_hd
+417798,025589,Cheveux School of Hair Design,Jacksonville,Onslow,for-profit,less-than-2-year,False,,False,,34.831595,-77.460879,2002,2014,ipeds_hd
+417804,037485,Durham Beauty Academy,Durham,Durham County,for-profit,less-than-2-year,False,,False,,35.962965,-78.977967,2004,2019,ipeds_hd
+421832,031090,Living Arts College,Raleigh,Wake County,for-profit,4-year,True,22,False,,35.942892,-78.555726,2002,2022,ipeds_hd
+427919,023328,CET-Durham,Durham,Durham County,private nonprofit,less-than-2-year,False,,False,Center for Employment Training,35.990998,-78.890217,2002,2017,ipeds_hd
+429997,022792,DUDLEY BEAUTY COLLEGE,GREENSBORO,,for-profit,less-than-2-year,False,,False,,,,2002,2002,ipeds_hd
+433174,031042,Carolinas College of Health Sciences,Charlotte,Mecklenburg County,public other,4-year,True,26,False,Atrium Health,35.181863,-80.927508,2002,2024,ipeds_hd
+434292,032373,Anson College of Cosmetology,Wadesboro,Anson County,for-profit,less-than-2-year,False,-2,False,,34.963535,-80.055083,2002,2021,ipeds_hd
+436632,033613,Gwinnett College,Raleigh,Wake County,for-profit,less-than-2-year,False,-2,False,LTT Enterprises Inc.,35.854605,-78.586818,2002,2024,ipeds_hd
+441177,-00000,EASTERN CONSERVATORY OF MUSIC,GREENSBORO,,unknown,,,,False,,,,2002,2003,ipeds_hd
+441511,035134,Apex School of Theology,Durham,Durham County,private nonprofit,4-year,True,,False,,35.922645,-78.841386,2002,2019,ipeds_hd
+442107,001459,STRAYER UNIVERSITY-CARY,MORRISVILLE,,for-profit,4-year,True,,False,,,,2002,2003,ipeds_hd
+442116,001459,STRAYER UNIVERSITY-NORTH CHARLOTTE,CHARLOTTE,,for-profit,4-year,True,,False,,,,2002,2003,ipeds_hd
+442125,001459,STRAYER UNIVERSITY-SOUTH CHARLOTTE,CHARLOTTE,,for-profit,4-year,True,,False,,,,2002,2003,ipeds_hd
+442365,010727,DeVry University-North Carolina,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,,35.137966,-80.931745,2002,2013,ipeds_hd
+442611,008221,NASCAR Technical Institute,Mooresville,Iredell County,for-profit,2-year,True,-2,False,Universal Technical Institute Inc.,35.605305,-80.855128,2003,2024,ipeds_hd
+442772,003743,UNION THEOLOGICAL SEMINARY & PRESBYTERIAN SCHOOL-CHARLOTTE,CHARLOTTE,,private nonprofit,4-year,True,,False,,,,2003,2003,ipeds_hd
+443076,036633,Hood Theological Seminary,Salisbury,Rowan County,private nonprofit,4-year,True,24,False,Hood Theological Seminary Board of Trustees,35.644603,-80.480643,2003,2024,ipeds_hd
+443474,420988,University of Phoenix-Charlotte Campus,,Mecklenburg,for-profit,4-year,True,,False,,35.1524,-80.949388,2003,2014,ipeds_hd
+443775,001459,STRAYER UNIVERSITY-NORTH RALEIGH CAMPUS,RALEIGH,,for-profit,4-year,True,,False,,,,2003,2003,ipeds_hd
+444006,-00000,EASTERN COLLEGE OF MUSIC,Greensboro,,private nonprofit,4-year,True,,False,,,,2003,2004,ipeds_hd
+444486,037773,Paul Mitchell the School-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,-2,False,Paul Mitchell Advanced Education,35.214191,-80.827602,2004,2024,ipeds_hd
+444778,038273,Charlotte Christian College and Theological Seminary,Charlotte,Mecklenburg County,private nonprofit,4-year,True,24,False,,35.159664,-80.737194,2004,2024,ipeds_hd
+445708,003404,Johnson & Wales University-Charlotte,Charlotte,Mecklenburg County,private nonprofit,4-year,True,22,False,Johnson & Wales University,35.233502,-80.851208,2004,2024,ipeds_hd
+446765,420988,University of Phoenix-Raleigh Campus,,Wake,for-profit,4-year,True,,False,,35.767691,-78.727535,2005,2014,ipeds_hd
+448442,007329,ITT Technical Institute-Charlotte South,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,,35.182074,-80.921103,2006,2017,ipeds_hd
+449117,023068,Platt College-Miller-Motte-Cary,Cary,Wake County,for-profit,2-year,True,,False,,35.755124,-78.740708,2006,2019,ipeds_hd
+450614,009459,Empire Beauty School-Concord,Concord,Cabarrus County,for-profit,less-than-2-year,False,-2,False,EEG Inc.,35.364022,-80.712059,2007,2024,ipeds_hd
+451352,035553,Southeastern College-Charlotte,Charlotte,Mecklenburg County,for-profit,2-year,True,-2,False,,35.152455,-80.894622,2008,2024,ipeds_hd
+451936,107329,ITT Technical Institute-Cary,Cary,Wake County,for-profit,4-year,True,,False,,35.75615,-78.732511,2008,2015,ipeds_hd
+451990,007329,ITT Technical Institute-High Point,High Point,Guilford County,for-profit,4-year,True,,False,,36.051087,-79.95817,2008,2017,ipeds_hd
+452027,013039,The Art Institute of Raleigh-Durham,Durham,Durham County,for-profit,4-year,True,,False,Education Management Corporation,35.991975,-78.905445,2008,2018,ipeds_hd
+453163,001459,Strayer University-North Carolina,Greensboro,Guilford County,for-profit,4-year,True,18,False,"Strategic Education, Inc.",36.051694,-79.882713,2010,2024,ipeds_hd
+454032,040983,TechSkills-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.165123,-80.892946,2008,2012,ipeds_hd
+454494,010490,Regency Beauty Institute-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.138328,-80.931732,2008,2016,ipeds_hd
+455141,041407,Aveda Institute-Chapel Hill,Chapel Hill,Orange County,for-profit,less-than-2-year,False,-2,False,Aveda Institute,35.927944,-79.026769,2009,2024,ipeds_hd
+455150,041407,Aveda Institute Chapel Hill,Chapel Hill,Orange County,unknown,,,,False,,35.912087,-79.058579,2009,2009,ipeds_hd
+455169,041435,Charlotte School of Law,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,,35.224834,-80.843305,2009,2017,ipeds_hd
+455178,041464,Daoist Traditions College of Chinese Medical Arts,Asheville,Buncombe County,for-profit,4-year,True,26,False,,35.606831,-82.568537,2009,2024,ipeds_hd
+455655,026142,Miller-Motte College-Greenville,Greenville,Pitt County,for-profit,2-year,True,,False,,35.598529,-77.400858,2009,2018,ipeds_hd
+455910,041294,Center for Massage,Asheville,Buncombe County,for-profit,less-than-2-year,False,-2,False,,35.593919,-82.55114,2009,2024,ipeds_hd
+456205,023068,Miller-Motte College-Raleigh,Raleigh,Wake County,for-profit,2-year,True,10,False,STVT-AAI Education Inc.,35.834569,-78.585676,2009,2024,ipeds_hd
+456445,007329,ITT Technical Institute-Charlotte North,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,,35.338374,-80.764873,2009,2017,ipeds_hd
+456773,010490,Regency Beauty Institute-Durham,Durham,Durham County,for-profit,less-than-2-year,False,,False,,36.017972,-78.909964,2009,2016,ipeds_hd
+456968,041203,Health And Style Institute,Greensboro,Guilford County,for-profit,2-year,False,-2,False,,36.037762,-79.840799,2009,2024,ipeds_hd
+457758,041493,Park West Barber School,Durham,Durham County,for-profit,less-than-2-year,False,,False,,35.903805,-78.893485,2010,2016,ipeds_hd
+458399,041157,Regina's College of Beauty-High Point,High Point,Guilford County,for-profit,less-than-2-year,False,,False,,35.95465,-80.014351,2010,2016,ipeds_hd
+458405,023068,Miller-Motte College-Fayetteville,Fayetteville,Cumberland County,for-profit,2-year,True,10,False,STVT-AAI Education Inc.,35.11096,-78.88167,2010,2024,ipeds_hd
+458706,023262,Brightwood College-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,Education Corporation of America,35.17702,-80.752731,2010,2018,ipeds_hd
+459019,021732,Empire Beauty School-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,-2,False,EEG Inc.,35.25855,-80.7837,2010,2024,ipeds_hd
+459028,020794,The Hair Design School-Durham,Durham,Durham,for-profit,less-than-2-year,False,,False,EEG Inc.,36.068089,-78.907235,2010,2014,ipeds_hd
+459037,007573,Empire Beauty School-E Greensboro,Greensboro,Guilford County,for-profit,less-than-2-year,False,,False,,36.08758,-79.759461,2010,2019,ipeds_hd
+459046,007573,Empire Beauty School-Winston-Salem,Winston-Salem,Forsyth County,for-profit,less-than-2-year,False,-2,False,EEG Inc.,36.152612,-80.282751,2010,2024,ipeds_hd
+459064,009459,Empire Beauty School-Pineville,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,-2,False,EEG Inc.,35.089864,-80.865367,2010,2024,ipeds_hd
+460002,041157,Regina's College of Beauty-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.23618,-80.88412,2010,2016,ipeds_hd
+460765,041781,Carolina College of Hair Design Inc,Asheville,Buncombe County,for-profit,less-than-2-year,False,-2,False,,35.584088,-82.601533,2011,2024,ipeds_hd
+460817,023068,Miller-Motte College-Jacksonville,Jacksonville,Onslow County,for-profit,2-year,True,13,False,STVT-AAI Education Inc.,34.797826,-77.432163,2011,2024,ipeds_hd
+460950,041728,Body Therapy Institute,Siler City,Chatham County,for-profit,less-than-2-year,False,,False,,35.780101,-79.336896,2011,2016,ipeds_hd
+461032,041542,Carolina College of Biblical Studies,Fayetteville,Cumberland County,private nonprofit,4-year,True,24,False,,35.05141,-78.939514,2011,2024,ipeds_hd
+461139,040733,Jung Tao School of Classical Chinese Medicine,Sugar Grove,Watauga County,private nonprofit,4-year,True,26,False,,36.263233,-81.785303,2011,2024,ipeds_hd
+461485,041730,Shepherds Theological Seminary,Cary,Wake County,private nonprofit,4-year,True,24,False,,35.744334,-78.742623,2011,2024,ipeds_hd
+461528,041737,Manna University,Fayetteville,Cumberland County,private nonprofit,4-year,True,22,False,,35.058616,-78.961305,2011,2024,ipeds_hd
+462099,020754,DeVry University's Keller Graduate School of Management-North Carolina,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,,35.138008,-80.934493,2011,2013,ipeds_hd
+462363,107329,ITT Technical Institute-Durham,Durham,Durham County,for-profit,4-year,True,,False,,35.91872,-78.843327,2011,2017,ipeds_hd
+468398,021584,Harrison College-Morrisville,Morrisville,Wake County,for-profit,2-year,True,,False,,35.859091,-78.8405,2011,2018,ipeds_hd
+475556,042047,Paul Mitchell the School-Raleigh,Raleigh,Wake County,for-profit,less-than-2-year,False,-2,False,Paul Mitchell Advanced Education,35.882566,-78.740471,2012,2024,ipeds_hd
+478616,020794,Empire Beauty School-West Greensboro,Greensboro,Guilford County,for-profit,less-than-2-year,False,-2,False,EEG Inc.,36.051588,-79.90432,2012,2024,ipeds_hd
+480037,042065,MyComputerCareer at Raleigh,Raleigh,Wake County,for-profit,2-year,True,-2,False,MyComputerCareer.com Inc.,35.767841,-78.727186,2012,2024,ipeds_hd
+480815,030106,Virginia College-Greensboro,Greensboro,Guilford County,for-profit,less-than-2-year,False,,False,Education Corporation of America,36.00925,-79.840151,2013,2018,ipeds_hd
+481377,042146,Grace College of Barbering,Greenville,Pitt County,private nonprofit,less-than-2-year,False,,False,,35.60596,-77.383201,2013,2018,ipeds_hd
+481720,013039,South University-High Point,High Point,Guilford County,for-profit,4-year,True,26,False,South University - Member LLC,36.040441,-79.963547,2013,2024,ipeds_hd
+482565,010727,DeVry University-North Carolina,Charlotte,Mecklenburg County,for-profit,4-year,True,29,False,Cogswell Capital,35.13766,-80.931971,2013,2023,ipeds_hd
+483425,042191,Alexander Paul Institute of Hair Design,Greenville,Pitt County,for-profit,less-than-2-year,False,-2,False,,35.604962,-77.371696,2014,2024,ipeds_hd
+484020,042284,Beyond Measure Barbering Institute,Mebane,Alamance County,for-profit,less-than-2-year,False,-2,False,,36.098405,-79.276539,2014,2024,ipeds_hd
+484729,420988,University of Phoenix-North Carolina,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,University of Phoenix,35.152358,-80.949346,2014,2020,ipeds_hd
+489344,006385,Chamberlain University-North Carolina,Charlotte,Mecklenburg County,for-profit,4-year,True,26,False,Adtalem Global Education,35.13766,-80.931971,2016,2024,ipeds_hd
+489937,002956,Carolina University,Winston-Salem,Forsyth County,private nonprofit,4-year,True,20,False,,36.087962,-80.250153,2016,2024,ipeds_hd
+490948,041799,Bull City Durham Beauty and Barber College,Durham,Durham County,for-profit,less-than-2-year,False,-2,False,"J & J of Virginia, Inc",35.989115,-78.889993,2017,2024,ipeds_hd
+491455,042266,Carolina Career College,Durham,Durham County,for-profit,less-than-2-year,False,,False,,35.880955,-78.851904,2018,2019,ipeds_hd
+492421,041799,No Grease Barber School,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,-2,False,"J & J of Virginia, Inc",35.21144,-80.757062,2018,2024,ipeds_hd
+493336,042146,Grace College of Barbering - Greensboro,Greensboro,Guilford County,unknown,,,,False,,36.057723,-79.830109,2018,2018,ipeds_hd
+493406,030095,Winston - Salem Barber School - Satellite,Greensboro,Guilford County,unknown,,,,False,,36.052842,-79.890991,2018,2018,ipeds_hd
+494001,041738,Elevate Salon Institute,Durham,Durham County,for-profit,less-than-2-year,False,-2,False,,35.993485,-78.898377,2019,2024,ipeds_hd
+494764,031763,Aviation Institute of Maintenance-Charlotte,Charlotte,Mecklenburg County,for-profit,2-year,False,-2,False,ATA Holding Corp,35.161941,-80.736311,2019,2024,ipeds_hd
+498119,030837,Galen Health Institutes-Asheville,Asheville,Buncombe County,for-profit,4-year,True,-2,False,,35.485235,-82.557273,2022,2024,ipeds_hd
+498881,043059,One Stop Academy,Fayetteville,Cumberland County,for-profit,less-than-2-year,False,-2,False,,34.99585,-78.966393,2023,2024,ipeds_hd
+499158,002963,Southeastern Baptist Theological Seminary-Nash County Extension Center,Nashville,Nash County,unknown,,,-2,False,,35.968642,-78.017437,2023,2023,ipeds_hd
+499167,002963,Southeastern Baptist Theological Seminary-Wake County Extension Center,Raleigh,Wake County,unknown,,,-2,False,,35.765865,-78.622044,2023,2023,ipeds_hd
+197920,022792,DUDLEYS BEAUTY COLLEGE,CHARLOTTE,,for-profit,,,,,,,,1997,2000,scorecard_only
+198288,031042,CAROLINAS MEDICAL CENTER SCHOOL OF RADIOLOGIC TECH,CHARLOTTE,,private nonprofit,,,,,,,,1996,1997,scorecard_only
+198482,021432,EAST COAST BIBLE COLLEGE,CHARLOTTE,,private nonprofit,,,,,,,,1996,1998,scorecard_only
+199227,031026,NORTH CAROLINA ACADEMY OF COSMETIC ARTS,ARDEN,,for-profit,,,,,,,,1996,1997,scorecard_only
+199342,012092,PLAZA SCHOOL OF BEAUTY CULTURE,CHARLOTTE,,for-profit,,,,,,,,1996,1996,scorecard_only
+199591,002969,SAINT MARYS COLLEGE,RALEIGH,,private nonprofit,,,,,,,,1996,1997,scorecard_only
+199616,011906,SALISBURY BUSINESS COLLEGE,SALISBURY,,for-profit,,,,,,,,1996,1996,scorecard_only
+364654,007907,TROUTMANS COLLEGE OF HAIR STYLING INC,RALEIGH,,for-profit,,,,,,,,1996,1997,scorecard_only
+369057,023371,ALLIANCE TRACTOR TRAILER TRAINING CENTER,ARDEN,,for-profit,,,,,,,,1996,1996,scorecard_only
+374413,031042,CHS NURSE ANESTHESIA PROGRAM-UNCC,CHARLOTTE,,private nonprofit,,,,,,,,2000,2000,scorecard_only
+374459,022279,MITCHELLS HAIRSTYLING ACADEMY,RALEIGH,,for-profit,,,,,,,,1996,1997,scorecard_only
+381574,023595,ALLIANCE TRACTOR TRAILER TRAINING CENTER,BENSON,,for-profit,,,,,,,,1996,1996,scorecard_only
+402457,023369,ALPHA BEAUTY SCHOOL-ASHEVILLE,ASHEVILLE,,for-profit,,,,,,,,1996,1999,scorecard_only
+407300,030927,ECPI COMPUTER INSTITUTE-RALEIGH,RALEIGH,,for-profit,,,,,,,,1996,1996,scorecard_only
+410326,030011,AURORA BEAUTY COLLEGE,WINSTON SALEM,,for-profit,,,,,,,,1996,1999,scorecard_only
+413927,002949,MOUNT OLIVE COLLEGE-NEW BERN CAMPUS,NEW BERN,,private nonprofit,,,,,,,,1996,1997,scorecard_only
+419299,031050,SWINSONS SCHOOL OF COSMETIC ART,GOLDSBORO,,for-profit,,,,,,,,1996,2000,scorecard_only
+423698,002949,MOUNT OLIVE COLLEGE-WILMINGTON,WILMINGTON,,private nonprofit,,,,,,,,1997,1997,scorecard_only
+500704,042821,Circle of Love Academy,Dudley,,for-profit,,,,False,,35.233541,-78.013987,2025,2025,scorecard_only
+500777,043088,Dooby Shop School of Cosmetology,Charlotte,,for-profit,,,,False,,35.263535,-80.85505,2025,2025,scorecard_only
+13180318,001459,Strayer University-Research Triangle Park Campus,Morrisville,,for-profit,,,,,,,,2004,2009,scorecard_only
+13180319,001459,Strayer University-North Charlotte,Charlotte,,for-profit,,,,,,,,2004,2009,scorecard_only
+13180320,001459,Strayer University-South Charlotte,Charlotte,,for-profit,,,,,,,,2004,2009,scorecard_only
+13180323,001459,Strayer University-North Raleigh Campus,Raleigh,,for-profit,,,,,,,,2004,2009,scorecard_only
+13180331,001459,Strayer University-Greensboro Campus,Greensboro,,for-profit,,,,,,,,2006,2009,scorecard_only
+13180347,001459,Strayer University-Garner Campus,Raleigh,,for-profit,,,,,,,,2008,2009,scorecard_only
+13180348,001459,Strayer University-Huntersville Campus,Raleigh,,for-profit,,,,,,,,2008,2009,scorecard_only
+19857001,002973,Gaston College,Dallas,,public other,,,,,,,,2011,2025,scorecard_only
+19975901,002963,Southeastern Baptist Theological Seminary-Nash County Extension Center,Nashville,,private nonprofit,,,,,,,,2023,2025,scorecard_only
+19975902,002963,Southeastern Baptist Theological Seminary-Wake County Extension Center,Raleigh,,private nonprofit,,,,,,,,2023,2025,scorecard_only
+19998001,030095,Winston - Salem Barber School - Satellite,Greensboro,,for-profit,,,,,,,,2018,2025,scorecard_only
+22055202,004938,South College-Asheville,Asheville,,for-profit,,,,,,,,2021,2025,scorecard_only
+23384201,003743,Union Presbyterian Seminary-Charlotte,Charlotte,,private nonprofit,,,,,,,,2004,2025,scorecard_only
+24893402,010198,ECPI University-Greensboro,Greensboro,,for-profit,,,,,,,,2013,2025,scorecard_only
+24893403,010198,ECPI University-Charlotte,Charlotte,,for-profit,,,,,,,,2013,2025,scorecard_only
+24893407,010198,ECPI University-Raleigh,Raleigh,,for-profit,,,,,,,,2013,2025,scorecard_only
+24893409,010198,ECPI University-Concord,Charlotte,,for-profit,,,,,,,,2013,2020,scorecard_only
+45316301,001459,Strayer University-North Charlotte,Concord,,for-profit,,,,,,,,2010,2023,scorecard_only
+45316302,001459,Strayer University-South Charlotte,Charlotte,,for-profit,,,,,,,,2010,2023,scorecard_only
+45316303,001459,Strayer University-North Raleigh Campus,Raleigh,,for-profit,,,,,,,,2010,2023,scorecard_only
+45316304,001459,Strayer University-Greensboro Campus,Greensboro,,for-profit,,,,,,,,2010,2020,scorecard_only
+45316305,001459,Strayer University-Huntersville Campus,Huntersville,,for-profit,,,,,,,,2010,2020,scorecard_only
+45316306,001459,Strayer University-South Raleigh Campus,Raleigh,,for-profit,,,,,,,,2010,2023,scorecard_only
+45775801,041493,Park West Barber School,Greensboro,,for-profit,,,,,,,,2012,2015,scorecard_only
+45775802,041493,Park West Barber School,Charlotte,,for-profit,,,,,,,,2012,2015,scorecard_only
+48137701,042146,Grace College of Barbering - Greensboro,Greensboro,,private nonprofit,,,,,,,,2018,2018,scorecard_only

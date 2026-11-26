@@ -1,0 +1,38 @@
+soc_code,occ_title,oews_year,area,employment,employment_rse_pct,annual_mean_wage,mean_wage_rse_pct,annual_p10,annual_p25,annual_median,annual_p75,annual_p90,top_coded
+00-0000,All Occupations,2025,North Carolina,4941820,0.0,64290,0.2,28580,36030,47970,75610,119640,False
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,2025,North Carolina,2490,8.1,77890,1.5,49880,61630,76040,92980,106350,False
+29-1126,Respiratory Therapists,2025,North Carolina,4630,2.4,81360,0.5,63990,68010,80090,87820,99520,False
+29-1141,Registered Nurses,2025,North Carolina,111120,0.8,90470,0.2,67660,78770,84350,102040,110220,False
+29-1292,Dental Hygienists,2025,North Carolina,6690,6.2,93640,1.0,77270,84150,97850,100930,103850,False
+29-2010,Clinical Laboratory Technologists and Technicians,2025,North Carolina,13710,2.9,62140,0.5,39860,47300,60650,77700,86490,False
+29-2031,Cardiovascular Technologists and Technicians,2025,North Carolina,1990,5.3,64850,0.4,38650,41180,55460,83510,101850,False
+29-2032,Diagnostic Medical Sonographers,2025,North Carolina,2970,3.7,87500,0.7,67070,77620,86010,100130,105530,False
+29-2034,Radiologic Technologists and Technicians,2025,North Carolina,9250,4.9,74770,0.9,52860,62870,74450,83340,99210,False
+29-2035,Magnetic Resonance Imaging Technologists,2025,North Carolina,1180,6.1,84860,1.4,63940,79460,85120,95920,101240,False
+29-2042,Emergency Medical Technicians,2025,North Carolina,6680,1.9,45790,0.6,35190,38260,44250,49310,59750,False
+29-2043,Paramedics,2025,North Carolina,5660,1.9,57320,0.4,44730,48630,57320,63820,75170,False
+29-2052,Pharmacy Technicians,2025,North Carolina,17260,2.9,44500,0.5,35820,37480,44530,48480,57360,False
+29-2055,Surgical Technologists,2025,North Carolina,4400,4.0,61530,0.7,45990,51540,60920,68520,78650,False
+29-2061,Licensed Practical and Licensed Vocational Nurses,2025,North Carolina,18010,3.4,63720,0.5,50480,59270,63270,69700,74730,False
+31-1131,Nursing Assistants,2025,North Carolina,64010,1.8,39280,0.5,30260,35950,38460,43850,47080,False
+31-2011,Occupational Therapy Assistants,2025,North Carolina,1590,7.8,69270,2.0,55130,62110,69390,76420,83360,False
+31-2021,Physical Therapist Assistants,2025,North Carolina,3280,5.5,68790,0.9,56100,62310,67540,76520,80850,False
+31-9091,Dental Assistants,2025,North Carolina,11450,4.3,51510,0.9,38240,47680,50380,57720,60200,False
+31-9092,Medical Assistants,2025,North Carolina,23650,3.1,44090,0.6,36010,38490,45140,47500,50850,False
+33-2011,Firefighters,2025,North Carolina,19410,4.2,43060,1.0,29360,34010,37940,47690,61940,False
+33-3051,Police and Sheriff's Patrol Officers,2025,North Carolina,22370,1.2,61390,0.4,46040,49460,59300,72700,80240,False
+35-1011,Chefs and Head Cooks,2025,North Carolina,4920,9.6,63960,3.5,38210,48360,61130,76330,92210,False
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",2025,North Carolina,8490,5.5,43670,4.2,26880,29270,38410,48300,61530,False
+43-6013,Medical Secretaries and Administrative Assistants,2025,North Carolina,56840,1.5,43790,0.3,35880,37930,44190,47440,55290,False
+47-2031,Carpenters,2025,North Carolina,13480,5.1,50510,1.4,35620,42150,49100,58810,63160,False
+47-2111,Electricians,2025,North Carolina,21640,3.5,56850,1.0,40130,47070,56800,61920,75060,False
+47-2152,"Plumbers, Pipefitters, and Steamfitters",2025,North Carolina,14510,7.2,56720,1.5,38860,46550,57080,63290,75850,False
+49-3023,Automotive Service Technicians and Mechanics,2025,North Carolina,26510,2.7,53510,1.3,31500,36600,48200,63170,79610,False
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,2025,North Carolina,11070,5.9,57910,1.2,39890,48040,57490,64770,76240,False
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",2025,North Carolina,15230,5.9,57400,1.4,37780,46830,57260,64310,77160,False
+49-9041,Industrial Machinery Mechanics,2025,North Carolina,15720,2.8,63540,0.8,43550,49650,62430,74420,81970,False
+49-9051,Electrical Power-Line Installers and Repairers,2025,North Carolina,5650,5.1,77570,1.9,48180,60490,77270,100310,105430,False
+49-9071,"Maintenance and Repair Workers, General",2025,North Carolina,43440,1.7,50460,0.7,33630,38970,47910,59560,70640,False
+51-4041,Machinists,2025,North Carolina,8330,3.3,54880,0.7,37110,45300,55230,62680,75570,False
+51-4121,"Welders, Cutters, Solderers, and Brazers",2025,North Carolina,11750,3.8,53720,1.0,38540,45400,50590,60870,71240,False
+53-3032,Heavy and Tractor-Trailer Truck Drivers,2025,North Carolina,62400,2.7,55810,0.8,39400,46320,51530,62640,76360,False

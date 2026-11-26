@@ -1,0 +1,338 @@
+cip4,title,cip2,stem_flag_approx
+0100,"Agriculture, General",01,True
+0101,Agricultural Business and Management,01,True
+0102,Agricultural Mechanization,01,True
+0103,Agricultural Production Operations,01,True
+0104,Agricultural and Food Products Processing,01,True
+0105,Agricultural and Domestic Animal Services,01,True
+0106,Applied Horticulture and Horticultural Business Services,01,True
+0107,International Agriculture,01,True
+0108,Agricultural Public Services,01,True
+0109,Animal Sciences,01,True
+0110,Food Science and Technology,01,True
+0111,Plant Sciences,01,True
+0112,Soil Sciences,01,True
+0113,Agriculture/Veterinary Preparatory Programs,01,True
+0180,Veterinary Medicine,01,True
+0181,Veterinary Biomedical and Clinical Sciences,01,True
+0183,Veterinary/Animal Health Technologies/Technicians,01,True
+0199,"Agricultural/Animal/Plant/Veterinary Science and Related Fields, Other",01,True
+0301,Natural Resources Conservation and Research,03,True
+0302,Environmental/Natural Resources Management and Policy,03,True
+0303,Fishing and Fisheries Sciences and Management,03,True
+0305,Forestry,03,True
+0306,Wildlife and Wildlands Science and Management,03,True
+0399,"Natural Resources and Conservation, Other",03,True
+0402,Architecture,04,False
+0403,"City/Urban, Community, and Regional Planning",04,False
+0404,Environmental Design,04,False
+0405,Interior Architecture,04,False
+0406,Landscape Architecture,04,False
+0409,Architectural Sciences and Technology,04,False
+0501,Area Studies,05,False
+0502,"Ethnic, Cultural Minority, Gender, and Group Studies",05,False
+0901,Communication and Media Studies,09,False
+0904,Journalism,09,False
+0907,"Radio, Television, and Digital Communication",09,False
+0909,"Public Relations, Advertising, and Applied Communication",09,False
+0999,"Communication, Journalism, and Related Programs, Other",09,False
+1001,Communications Technologies/Technicians,10,False
+1002,Audiovisual Communications Technologies/Technicians,10,False
+1003,Graphic Communications,10,False
+1101,"Computer and Information Sciences, General",11,True
+1102,Computer Programming,11,True
+1103,Data Processing,11,True
+1104,Information Science/Studies,11,True
+1105,Computer Systems Analysis,11,True
+1106,Data Entry/Microcomputer Applications,11,True
+1107,Computer Science,11,True
+1108,Computer Software and Media Applications,11,True
+1109,Computer Systems Networking and Telecommunications,11,True
+1110,Computer/Information Technology Administration and Management,11,True
+1199,"Computer and Information Sciences and Support Services, Other",11,True
+1203,Funeral Service and Mortuary Science,12,False
+1204,Cosmetology and Related Personal Grooming Services,12,False
+1205,Culinary Arts and Related Services,12,False
+1301,"Education, General",13,False
+1302,"Bilingual, Multilingual, and Multicultural Education",13,False
+1303,Curriculum and Instruction,13,False
+1304,Educational Administration and Supervision,13,False
+1305,Educational/Instructional Media Design,13,False
+1306,"Educational Assessment, Evaluation, and Research",13,False
+1307,International and Comparative Education,13,False
+1309,Social and Philosophical Foundations of Education,13,False
+1310,Special Education and Teaching,13,False
+1311,Student Counseling and Personnel Services,13,False
+1312,"Teacher Education and Professional Development, Specific Levels and Methods",13,False
+1313,"Teacher Education and Professional Development, Specific Subject Areas",13,False
+1314,Teaching English or French as a Second or Foreign Language,13,False
+1315,Teaching Assistants/Aides,13,False
+1399,"Education, Other",13,False
+1401,"Engineering, General",14,True
+1402,"Aerospace, Aeronautical, and Astronautical/Space Engineering",14,True
+1403,Agricultural Engineering,14,True
+1404,Architectural Engineering,14,True
+1405,Biomedical/Medical Engineering,14,True
+1407,Chemical Engineering,14,True
+1408,Civil Engineering,14,True
+1409,Computer Engineering,14,True
+1410,"Electrical, Electronics, and Communications Engineering",14,True
+1411,Engineering Mechanics,14,True
+1412,Engineering Physics,14,True
+1414,Environmental/Environmental Health Engineering,14,True
+1418,Materials Engineering,14,True
+1419,Mechanical Engineering,14,True
+1423,Nuclear Engineering,14,True
+1427,Systems Engineering,14,True
+1428,Textile Sciences and Engineering,14,True
+1433,Construction Engineering,14,True
+1435,Industrial Engineering,14,True
+1436,Manufacturing Engineering,14,True
+1437,Operations Research,14,True
+1438,Surveying Engineering,14,True
+1442,"Mechatronics, Robotics, and Automation Engineering",14,True
+1444,Engineering Chemistry,14,True
+1499,"Engineering, Other",14,True
+1500,"Engineering Technologies/Technicians, General",15,True
+1501,Architectural Engineering Technologies/Technicians,15,True
+1502,Civil Engineering Technologies/Technicians,15,True
+1503,Electrical/Electronic Engineering Technologies/Technicians,15,True
+1504,Electromechanical Technologies/Technicians,15,True
+1505,Environmental Control Technologies/Technicians,15,True
+1506,Industrial Production Technologies/Technicians,15,True
+1507,Quality Control and Safety Technologies/Technicians,15,True
+1508,Mechanical Engineering Related Technologies/Technicians,15,True
+1510,Construction Engineering Technology/Technician,15,True
+1511,Engineering-Related Technologies/Technicians,15,True
+1512,Computer Engineering Technologies/Technicians,15,True
+1513,Drafting/Design Engineering Technologies/Technicians,15,True
+1515,Engineering-Related Fields,15,True
+1516,Nanotechnology,15,True
+1517,Energy Systems Technologies/Technicians,15,True
+1599,"Engineering/Engineering-Related Technologies/Technicians, Other",15,True
+1601,"Linguistic, Comparative, and Related Language Studies and Services",16,False
+1603,"East Asian Languages, Literatures, and Linguistics",16,False
+1604,"Slavic, Baltic and Albanian Languages, Literatures, and Linguistics",16,False
+1605,"Germanic Languages, Literatures, and Linguistics",16,False
+1607,"South Asian Languages, Literatures, and Linguistics",16,False
+1608,"Iranian/Persian Languages, Literatures, and Linguistics",16,False
+1609,"Romance Languages, Literatures, and Linguistics",16,False
+1611,"Middle/Near Eastern and Semitic Languages, Literatures, and Linguistics",16,False
+1612,"Classics and Classical Languages, Literatures, and Linguistics",16,False
+1616,American Sign Language,16,False
+1617,Second Language Learning,16,False
+1699,"Foreign Languages, Literatures, and Linguistics, Other",16,False
+1901,"Family and Consumer Sciences/Human Sciences, General",19,False
+1904,Family and Consumer Economics and Related Studies,19,False
+1905,"Foods, Nutrition, and Related Services",19,False
+1906,Housing and Human Environments,19,False
+1907,"Human Development, Family Studies, and Related Services",19,False
+1909,Apparel and Textiles,19,False
+2200,Non-Professional Legal Studies,22,False
+2201,Law,22,False
+2202,Legal Research and Advanced Professional Studies,22,False
+2203,Legal Support Services,22,False
+2301,"English Language and Literature, General",23,False
+2313,Rhetoric and Composition/Writing Studies,23,False
+2314,Literature,23,False
+2399,"English Language and Literature/Letters, Other",23,False
+2401,"Liberal Arts and Sciences, General Studies and Humanities",24,False
+2501,Library Science and Administration,25,False
+2503,Library and Archives Assisting,25,False
+2601,"Biology, General",26,True
+2602,"Biochemistry, Biophysics and Molecular Biology",26,True
+2603,Botany/Plant Biology,26,True
+2604,Cell/Cellular Biology and Anatomical Sciences,26,True
+2605,Microbiological Sciences and Immunology,26,True
+2607,Zoology/Animal Biology,26,True
+2608,Genetics,26,True
+2609,"Physiology, Pathology and Related Sciences",26,True
+2610,Pharmacology and Toxicology,26,True
+2611,"Biomathematics, Bioinformatics, and Computational Biology",26,True
+2612,Biotechnology,26,True
+2613,"Ecology, Evolution, Systematics, and Population Biology",26,True
+2614,Molecular Medicine,26,True
+2615,Neurobiology and Neurosciences,26,True
+2699,"Biological and Biomedical Sciences, Other",26,True
+2701,Mathematics,27,True
+2703,Applied Mathematics,27,True
+2705,Statistics,27,True
+2706,Applied Statistics,27,True
+2799,"Mathematics and Statistics, Other",27,True
+2902,"Intelligence, Command Control and Information Operations",29,False
+2999,"Military Technologies and Applied Sciences, Other",29,False
+3000,"Multi-/Interdisciplinary Studies, General",30,False
+3001,Biological and Physical Sciences,30,False
+3005,Peace Studies and Conflict Resolution,30,False
+3006,Systems Science and Theory,30,False
+3008,Mathematics and Computer Science,30,False
+3010,Biopsychology,30,False
+3011,Gerontology,30,False
+3012,Historic Preservation and Conservation,30,False
+3013,Medieval and Renaissance Studies,30,False
+3015,"Science, Technology and Society",30,False
+3017,Behavioral Sciences,30,False
+3018,Natural Sciences,30,False
+3019,Nutrition Sciences,30,False
+3020,International/Globalization Studies,30,False
+3022,Classical and Ancient Studies,30,False
+3023,Intercultural/Multicultural and Diversity Studies,30,False
+3025,Cognitive Science,30,False
+3028,Dispute Resolution,30,False
+3029,Maritime Studies,30,False
+3030,Computational Science,30,False
+3032,Marine Sciences,30,False
+3033,Sustainability Studies,30,False
+3036,Cultural Studies and Comparative Literature,30,False
+3039,Economics and Computer Science,30,False
+3044,Geography and Environmental Studies,30,False
+3051,"Philosophy, Politics, and Economics",30,False
+3070,Data Science,30,False
+3071,Data Analytics,30,False
+3099,"Multi/Interdisciplinary Studies, Other",30,False
+3101,"Parks, Recreation, and Leisure Studies",31,False
+3103,"Parks, Recreation, and Leisure Facilities Management",31,False
+3105,"Sports, Kinesiology, and Physical Education/Fitness",31,False
+3106,Outdoor Education,31,False
+3199,"Parks, Recreation, Leisure, Fitness, and Kinesiology, Other",31,False
+3301,Citizenship Activities,33,False
+3601,Leisure and Recreational Activities,36,False
+3701,Personal Awareness and Self-Improvement,37,False
+3800,"Philosophy and Religious Studies, General",38,False
+3801,Philosophy,38,False
+3802,Religion/Religious Studies,38,False
+3899,"Philosophy and Religious Studies, Other",38,False
+3902,Bible/Biblical Studies,39,False
+3903,Missions/Missionary Studies and Missiology,39,False
+3904,Religious Education,39,False
+3905,Religious Music and Worship,39,False
+3906,Theological and Ministerial Studies,39,False
+3907,Pastoral Counseling and Specialized Ministries,39,False
+3999,"Theology and Religious Vocations, Other",39,False
+4001,"Physical Sciences, General",40,True
+4002,Astronomy and Astrophysics,40,True
+4004,Atmospheric Sciences and Meteorology,40,True
+4005,Chemistry,40,True
+4006,Geological and Earth Sciences/Geosciences,40,True
+4008,Physics,40,True
+4010,Materials Sciences,40,True
+4099,"Physical Sciences, Other",40,True
+4100,"Science Technologies/Technicians, General",41,True
+4101,Biology/Biotechnology Technologies/Technicians,41,True
+4102,Nuclear and Industrial Radiologic Technologies/Technicians,41,True
+4103,Physical Science Technologies/Technicians,41,True
+4199,"Science Technologies/Technicians, Other",41,True
+4201,"Psychology, General",42,False
+4227,Research and Experimental Psychology,42,False
+4228,"Clinical, Counseling and Applied Psychology",42,False
+4299,"Psychology, Other",42,False
+4301,Criminal Justice and Corrections,43,False
+4302,Fire Protection,43,False
+4303,Homeland Security,43,False
+4304,Security Science and Technology,43,False
+4399,"Homeland Security, Law Enforcement, Firefighting and Related Protective Services, Other",43,False
+4400,"Human Services, General",44,False
+4402,Community Organization and Advocacy,44,False
+4404,Public Administration,44,False
+4405,Public Policy Analysis,44,False
+4407,Social Work,44,False
+4499,"Public Administration and Social Service Professions, Other",44,False
+4501,"Social Sciences, General",45,False
+4502,Anthropology,45,False
+4503,Archeology,45,False
+4504,Criminology,45,False
+4505,Demography,45,False
+4506,Economics,45,False
+4507,Geography and Cartography,45,False
+4509,International Relations and National Security Studies,45,False
+4510,Political Science and Government,45,False
+4511,Sociology,45,False
+4512,Urban Studies/Affairs,45,False
+4513,Sociology and Anthropology,45,False
+4599,"Social Sciences, Other",45,False
+4601,Mason/Masonry,46,False
+4602,Carpenters,46,False
+4603,Electrical and Power Transmission Installers,46,False
+4604,"Building/Construction Finishing, Management, and Inspection",46,False
+4605,Plumbing and Related Water Supply Services,46,False
+4699,"Construction Trades, Other",46,False
+4701,Electrical/Electronics Maintenance and Repair Technologies/Technicians,47,False
+4702,"Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician (HAC, HACR, HVAC, HVACR)",47,False
+4703,Heavy/Industrial Equipment Maintenance Technologies/Technicians,47,False
+4704,Precision Systems Maintenance and Repair Technologies/Technicians,47,False
+4706,Vehicle Maintenance and Repair Technologies/Technicians,47,False
+4799,"Mechanic and Repair Technologies/Technicians, Other",47,False
+4803,Leatherworking and Upholstery,48,False
+4805,Precision Metal Working,48,False
+4807,Woodworking,48,False
+4899,"Precision Production, Other",48,False
+4901,Air Transportation,49,False
+4902,Ground Transportation,49,False
+5001,"Visual and Performing Arts, General",50,False
+5002,"Crafts/Craft Design, Folk Art and Artisanry",50,False
+5003,Dance,50,False
+5004,Design and Applied Arts,50,False
+5005,Drama/Theatre Arts and Stagecraft,50,False
+5006,Film/Video and Photographic Arts,50,False
+5007,Fine and Studio Arts,50,False
+5009,Music,50,False
+5010,"Arts, Entertainment, and Media Management",50,False
+5099,"Visual and Performing Arts, Other",50,False
+5100,"Health Services/Allied Health/Health Sciences, General",51,False
+5102,Communication Disorders Sciences and Services,51,False
+5104,Dentistry,51,False
+5105,Advanced/Graduate Dentistry and Oral Sciences,51,False
+5106,Dental Support Services and Allied Professions,51,False
+5107,Health and Medical Administrative Services,51,False
+5108,Allied Health and Medical Assisting Services,51,False
+5109,"Allied Health Diagnostic, Intervention, and Treatment Professions",51,False
+5110,Clinical/Medical Laboratory Science/Research and Allied Professions,51,False
+5111,Health/Medical Preparatory Programs,51,False
+5112,Medicine,51,False
+5114,Medical Clinical Sciences/Graduate Medical Studies,51,False
+5115,Mental and Social Health Services and Allied Professions,51,False
+5116,Nursing,51,False
+5117,Optometry,51,False
+5118,Ophthalmic and Optometric Support Services and Allied Professions,51,False
+5119,Osteopathic Medicine/Osteopathy,51,False
+5120,"Pharmacy, Pharmaceutical Sciences, and Administration",51,False
+5122,Public Health,51,False
+5123,Rehabilitation and Therapeutic Professions,51,False
+5124,Veterinary Medicine,51,False
+5125,Veterinary Biomedical and Clinical Sciences,51,False
+5126,Health Aides/Attendants/Orderlies,51,False
+5127,Medical Illustration and Informatics,51,False
+5131,Dietetics and Clinical Nutrition Services,51,False
+5132,"Health Professions Education, Ethics, and Humanities",51,False
+5133,Alternative and Complementary Medicine and Medical Systems,51,False
+5135,Somatic Bodywork and Related Therapeutic Services,51,False
+5136,Movement and Mind-Body Therapies and Education,51,False
+5137,Energy and Biologically Based Therapies,51,False
+5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing",51,False
+5139,"Practical Nursing, Vocational Nursing and Nursing Assistants",51,False
+5199,"Health Professions and Related Clinical Sciences, Other",51,False
+5201,"Business/Commerce, General",52,False
+5202,"Business Administration, Management and Operations",52,False
+5203,Accounting and Related Services,52,False
+5204,Business Operations Support and Assistant Services,52,False
+5205,Business/Corporate Communications,52,False
+5206,Business/Managerial Economics,52,False
+5207,Entrepreneurial and Small Business Operations,52,False
+5208,Finance and Financial Management Services,52,False
+5209,Hospitality Administration/Management,52,False
+5210,Human Resources Management and Services,52,False
+5211,International Business,52,False
+5212,Management Information Systems and Services,52,False
+5213,Management Sciences and Quantitative Methods,52,False
+5214,Marketing,52,False
+5215,Real Estate,52,False
+5216,Taxation,52,False
+5217,Insurance,52,False
+5218,"General Sales, Merchandising and Related Marketing Operations",52,False
+5219,"Specialized Sales, Merchandising and  Marketing Operations",52,False
+5220,Construction Management,52,False
+5221,Telecommunications Management,52,False
+5299,"Business, Management, Marketing, and Related Support Services, Other",52,False
+5401,History,54,False
+6005,Medical Residency Programs - Subspecialty Certificates,60,False
+6126,Radiology Residency/Fellowship Programs,61,False
