@@ -163,7 +163,7 @@ unitid,opeid6,name,city,county,sector,level,degree_granting,carnegie_basic_2021,
 433174,031042,Carolinas College of Health Sciences,Charlotte,Mecklenburg County,public other,4-year,True,26,False,Atrium Health,35.181863,-80.927508,2002,2024,ipeds_hd
 434292,032373,Anson College of Cosmetology,Wadesboro,Anson County,for-profit,less-than-2-year,False,-2,False,,34.963535,-80.055083,2002,2021,ipeds_hd
 436632,033613,Gwinnett College,Raleigh,Wake County,for-profit,less-than-2-year,False,-2,False,LTT Enterprises Inc.,35.854605,-78.586818,2002,2024,ipeds_hd
-441177,-00000,EASTERN CONSERVATORY OF MUSIC,GREENSBORO,,unknown,,,,False,,,,2002,2003,ipeds_hd
+441177,000000,EASTERN CONSERVATORY OF MUSIC,GREENSBORO,,private nonprofit,4-year,,,False,,,,2002,2003,ipeds_hd
 441511,035134,Apex School of Theology,Durham,Durham County,private nonprofit,4-year,True,,False,,35.922645,-78.841386,2002,2019,ipeds_hd
 442107,001459,STRAYER UNIVERSITY-CARY,MORRISVILLE,,for-profit,4-year,True,,False,,,,2002,2003,ipeds_hd
 442116,001459,STRAYER UNIVERSITY-NORTH CHARLOTTE,CHARLOTTE,,for-profit,4-year,True,,False,,,,2002,2003,ipeds_hd
@@ -190,7 +190,7 @@ unitid,opeid6,name,city,county,sector,level,degree_granting,carnegie_basic_2021,
 454032,040983,TechSkills-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.165123,-80.892946,2008,2012,ipeds_hd
 454494,010490,Regency Beauty Institute-Charlotte,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,,False,,35.138328,-80.931732,2008,2016,ipeds_hd
 455141,041407,Aveda Institute-Chapel Hill,Chapel Hill,Orange County,for-profit,less-than-2-year,False,-2,False,Aveda Institute,35.927944,-79.026769,2009,2024,ipeds_hd
-455150,041407,Aveda Institute Chapel Hill,Chapel Hill,Orange County,unknown,,,,False,,35.912087,-79.058579,2009,2009,ipeds_hd
+455150,041407,Aveda Institute Chapel Hill,Chapel Hill,Orange County,not reported,,,,False,,35.912087,-79.058579,2009,2009,ipeds_hd
 455169,041435,Charlotte School of Law,Charlotte,Mecklenburg County,for-profit,4-year,True,,False,,35.224834,-80.843305,2009,2017,ipeds_hd
 455178,041464,Daoist Traditions College of Chinese Medical Arts,Asheville,Buncombe County,for-profit,4-year,True,26,False,,35.606831,-82.568537,2009,2024,ipeds_hd
 455655,026142,Miller-Motte College-Greenville,Greenville,Pitt County,for-profit,2-year,True,,False,,35.598529,-77.400858,2009,2018,ipeds_hd
@@ -234,14 +234,14 @@ unitid,opeid6,name,city,county,sector,level,degree_granting,carnegie_basic_2021,
 490948,041799,Bull City Durham Beauty and Barber College,Durham,Durham County,for-profit,less-than-2-year,False,-2,False,"J & J of Virginia, Inc",35.989115,-78.889993,2017,2024,ipeds_hd
 491455,042266,Carolina Career College,Durham,Durham County,for-profit,less-than-2-year,False,,False,,35.880955,-78.851904,2018,2019,ipeds_hd
 492421,041799,No Grease Barber School,Charlotte,Mecklenburg County,for-profit,less-than-2-year,False,-2,False,"J & J of Virginia, Inc",35.21144,-80.757062,2018,2024,ipeds_hd
-493336,042146,Grace College of Barbering - Greensboro,Greensboro,Guilford County,unknown,,,,False,,36.057723,-79.830109,2018,2018,ipeds_hd
-493406,030095,Winston - Salem Barber School - Satellite,Greensboro,Guilford County,unknown,,,,False,,36.052842,-79.890991,2018,2018,ipeds_hd
+493336,042146,Grace College of Barbering - Greensboro,Greensboro,Guilford County,not reported,,,,False,,36.057723,-79.830109,2018,2018,ipeds_hd
+493406,030095,Winston - Salem Barber School - Satellite,Greensboro,Guilford County,not reported,,,,False,,36.052842,-79.890991,2018,2018,ipeds_hd
 494001,041738,Elevate Salon Institute,Durham,Durham County,for-profit,less-than-2-year,False,-2,False,,35.993485,-78.898377,2019,2024,ipeds_hd
 494764,031763,Aviation Institute of Maintenance-Charlotte,Charlotte,Mecklenburg County,for-profit,2-year,False,-2,False,ATA Holding Corp,35.161941,-80.736311,2019,2024,ipeds_hd
 498119,030837,Galen Health Institutes-Asheville,Asheville,Buncombe County,for-profit,4-year,True,-2,False,,35.485235,-82.557273,2022,2024,ipeds_hd
 498881,043059,One Stop Academy,Fayetteville,Cumberland County,for-profit,less-than-2-year,False,-2,False,,34.99585,-78.966393,2023,2024,ipeds_hd
-499158,002963,Southeastern Baptist Theological Seminary-Nash County Extension Center,Nashville,Nash County,unknown,,,-2,False,,35.968642,-78.017437,2023,2023,ipeds_hd
-499167,002963,Southeastern Baptist Theological Seminary-Wake County Extension Center,Raleigh,Wake County,unknown,,,-2,False,,35.765865,-78.622044,2023,2023,ipeds_hd
+499158,002963,Southeastern Baptist Theological Seminary-Nash County Extension Center,Nashville,Nash County,not reported,,,-2,False,,35.968642,-78.017437,2023,2023,ipeds_hd
+499167,002963,Southeastern Baptist Theological Seminary-Wake County Extension Center,Raleigh,Wake County,not reported,,,-2,False,,35.765865,-78.622044,2023,2023,ipeds_hd
 197920,022792,DUDLEYS BEAUTY COLLEGE,CHARLOTTE,,for-profit,,,,,,,,1997,2000,scorecard_only
 198288,031042,CAROLINAS MEDICAL CENTER SCHOOL OF RADIOLOGIC TECH,CHARLOTTE,,private nonprofit,,,,,,,,1996,1997,scorecard_only
 198482,021432,EAST COAST BIBLE COLLEGE,CHARLOTTE,,private nonprofit,,,,,,,,1996,1998,scorecard_only

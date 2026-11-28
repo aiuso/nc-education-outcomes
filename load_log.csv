@@ -150,4 +150,3 @@ scorecard_fos,FieldOfStudyData2223_2324_PP.csv,a7bc8e2c2d74e348d717733e4a6579f94
 scorecard_fos,Most-Recent-Cohorts-Field-of-Study.csv,dce5dc77722b23ca4f0dea94cb2302fc53983e6be6830062339f616d0bdd1b3e,6170741,2026-11-26T04:42:03.907871+00:00,NC-filtered copy
 fred,NCUR.csv,9ae2d453bf83f8cdbef74405fc0d5acc7de80cb65897143127e50d7e010339d7,9210,2026-11-26T04:13:03.295768+00:00,
 fred,CPIAUCSL.csv,c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde,17782,2026-11-26T04:13:03.459768+00:00,
-bls_oews,oesm25st.zip,74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6,7563829,2026-11-26T13:30:00+00:00,https://www.bls.gov/oes/special-requests/oesm25st.zip (May 2025 state file); NC rows for 36 selected SOC codes extracted to raw_nc/bls_oews/oews_m2025_nc_selected.csv; zip itself not kept

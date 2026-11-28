@@ -1,0 +1,135 @@
+hs_id,district,hs_name,ncessch,ccd_name,county,city,latitude,longitude,charter,enrollment_2023,match,county_fips
+1,Charlotte-Mecklenburg Schools,Ardrey Kell High School,370297002910,Ardrey Kell High School,Mecklenburg,Charlotte,35.02999,-80.82665,0,3605.0,ccd,37119
+2,Charlotte-Mecklenburg Schools,Ballantyne Ridge High School,,,Mecklenburg,Charlotte,35.072455,-80.837419,0,,manual,37119
+3,Charlotte-Mecklenburg Schools,Butler High School,370297002324,Butler High School,Mecklenburg,Matthews,35.1203,-80.6916,0,1843.0,ccd,37119
+4,Charlotte-Mecklenburg Schools,Cato Middle College High School,370297003000,Cato Middle College High School,Mecklenburg,Charlotte,35.2649,-80.7312,0,194.0,ccd,37119
+5,Charlotte-Mecklenburg Schools,Central Piedmont Early College,370297002842,Central Piedmont Early College,Mecklenburg,Charlotte,35.216217,-80.830449,0,178.0,ccd,37119
+6,Charlotte-Mecklenburg Schools,Char Eng Early College-UNCC,370297003315,Char Eng Early College-UNCC,Mecklenburg,Charlotte,35.308908,-80.744073,0,316.0,ccd,37119
+7,Charlotte-Mecklenburg Schools,Charlotte Teacher Early College,370297003418,Charlotte Teacher Early College,Mecklenburg,Charlotte,35.308908,-80.744073,0,198.0,ccd,37119
+8,Charlotte-Mecklenburg Schools,Charlotte-Mecklenburg Virtual School,370297003405,Charlotte-Mecklenburg Virtual School,Mecklenburg,Charlotte,35.155297,-80.900227,0,912.0,ccd,37119
+9,Charlotte-Mecklenburg Schools,Cochrane Collegiate Academy,370297001203,Cochrane Collegiate Academy,Mecklenburg,Charlotte,35.2465,-80.7501,0,851.0,ccd,37119
+10,Charlotte-Mecklenburg Schools,East Mecklenburg High School,370297001214,East Mecklenburg High School,Mecklenburg,Charlotte,35.176,-80.758,0,2372.0,ccd,37119
+11,Charlotte-Mecklenburg Schools,Garinger High - International Studies,,,Mecklenburg,Charlotte,35.2411,-80.7829,0,,manual,37119
+12,Charlotte-Mecklenburg Schools,Garinger High - New Technology,,,Mecklenburg,Charlotte,35.2411,-80.7829,0,,manual,37119
+13,Charlotte-Mecklenburg Schools,Garinger High School,370297003245,Garinger High School,Mecklenburg,Charlotte,35.2411,-80.7829,0,1803.0,ccd,37119
+14,Charlotte-Mecklenburg Schools,Garinger High-Business & Finance,,,Mecklenburg,Charlotte,35.2411,-80.7829,0,,manual,37119
+15,Charlotte-Mecklenburg Schools,Garinger High-Math/Science,,,Mecklenburg,Charlotte,35.2411,-80.7829,0,,manual,37119
+16,Charlotte-Mecklenburg Schools,Harding University High School,370297001221,Harding University High School,Mecklenburg,Charlotte,35.2366,-80.9026,0,1233.0,ccd,37119
+17,Charlotte-Mecklenburg Schools,Harper Middle College High,370297003313,Harper Middle College High,Mecklenburg,Charlotte,35.1296,-80.8956,0,153.0,ccd,37119
+18,Charlotte-Mecklenburg Schools,Hawthorne Academy of Health Sciences,370297002228,Hawthorne Academy of Health Sciences,Mecklenburg,Charlotte,35.22846,-80.814761,0,253.0,ccd,37119
+19,Charlotte-Mecklenburg Schools,Hopewell High School,370297002593,Hopewell High School,Mecklenburg,Huntersville,35.3784,-80.911,0,1774.0,ccd,37119
+20,Charlotte-Mecklenburg Schools,Independence High School,370297001229,Independence High School,Mecklenburg,Charlotte,35.1972,-80.6874,0,2020.0,ccd,37119
+21,Charlotte-Mecklenburg Schools,J. T. Williams Secondary Montessori,370297003416,Williams Secondary Montessori,Mecklenburg,Charlotte,35.266666,-80.841373,0,362.0,ccd,37119
+22,Charlotte-Mecklenburg Schools,Julius L. Chambers High School,370297002326,Julius L. Chambers High School,Mecklenburg,Charlotte,35.3004,-80.7692,0,2316.0,ccd,37119
+23,Charlotte-Mecklenburg Schools,Levine Middle College High Sch,370297003318,Levine Middle College High Sch,Mecklenburg,Matthews,35.10741,-80.692786,0,200.0,ccd,37119
+24,Charlotte-Mecklenburg Schools,Mallard Creek High School,370297002811,Mallard Creek High School,Mecklenburg,Charlotte,35.3652,-80.77,0,2099.0,ccd,37119
+25,Charlotte-Mecklenburg Schools,Merancas Middle College-CPCC,370297003421,Merancas Middle College-CPCC,Mecklenburg,Huntersville,35.393407,-80.840844,0,190.0,ccd,37119
+26,Charlotte-Mecklenburg Schools,Military and Global Leadership,370297003042,Military and Global Leadership,Mecklenburg,Charlotte,35.22846,-80.814761,0,116.0,ccd,37119
+27,Charlotte-Mecklenburg Schools,Myers Park High School,370297001244,Myers Park High School,Mecklenburg,Charlotte,35.170971,-80.832668,0,3430.0,ccd,37119
+28,Charlotte-Mecklenburg Schools,North Mecklenburg High School,370297001248,North Mecklenburg High School,Mecklenburg,Huntersville,35.372964,-80.833704,0,2061.0,ccd,37119
+29,Charlotte-Mecklenburg Schools,Northwest School of the Arts,370297001250,Northwest School of the Arts,Mecklenburg,Charlotte,35.2571,-80.8567,0,1008.0,ccd,37119
+30,Charlotte-Mecklenburg Schools,Olympic High - Biotech Health Pub Admin,,,Mecklenburg,Charlotte,35.157999,-80.952276,0,,manual,37119
+31,Charlotte-Mecklenburg Schools,Olympic High - Renaissance School,,,Mecklenburg,Charlotte,35.157999,-80.952276,0,,manual,37119
+32,Charlotte-Mecklenburg Schools,Olympic High School,370297001255,Olympic High School,Mecklenburg,Charlotte,35.157999,-80.952276,0,1500.0,ccd,37119
+33,Charlotte-Mecklenburg Schools,Olympic High-Leadership and Development,,,Mecklenburg,Charlotte,35.157999,-80.952276,0,,manual,37119
+34,Charlotte-Mecklenburg Schools,Olympic High-Math Eng Tech Science,,,Mecklenburg,Charlotte,35.157999,-80.952276,0,,manual,37119
+35,Charlotte-Mecklenburg Schools,Olympic TEAM High School,,,Mecklenburg,Charlotte,35.157999,-80.952276,0,,manual,37119
+36,Charlotte-Mecklenburg Schools,Palisades High School,370297003622,Palisades High School,Mecklenburg,Charlotte,35.091529,-81.020857,0,2241.0,ccd,37119
+37,Charlotte-Mecklenburg Schools,Phillip O Berry Academy of Technology,370297002641,Phillip O Berry Academy of Technology,Mecklenburg,Charlotte,35.2392,-80.8917,0,1533.0,ccd,37119
+38,Charlotte-Mecklenburg Schools,Providence High School,370297002220,Providence High School,Mecklenburg,Charlotte,35.1103,-80.7639,0,2126.0,ccd,37119
+39,Charlotte-Mecklenburg Schools,Rocky River High School,370297003173,Rocky River High School,Mecklenburg,Mint Hill,35.214252,-80.640044,0,1535.0,ccd,37119
+40,Charlotte-Mecklenburg Schools,South Mecklenburg High School,370297001274,South Mecklenburg High School,Mecklenburg,Charlotte,35.109707,-80.859333,0,3244.0,ccd,37119
+41,Charlotte-Mecklenburg Schools,Turning Point Academy-Charlotte,370297000871,Turning Point Academy,Mecklenburg,Charlotte,35.273766,-80.950755,0,123.0,ccd,37119
+42,Charlotte-Mecklenburg Schools,West Charlotte High School,370297001285,West Charlotte High School,Mecklenburg,Charlotte,35.2654,-80.8585,0,1674.0,ccd,37119
+43,Charlotte-Mecklenburg Schools,West Mecklenburg High School,370297001286,West Mecklenburg High School,Mecklenburg,Charlotte,35.2474,-80.952168,0,1287.0,ccd,37119
+44,Charlotte-Mecklenburg Schools,William Amos Hough High,370297003175,William Amos Hough High,Mecklenburg,Cornelius,35.468143,-80.828093,0,2503.0,ccd,37119
+45,Union County Public Schools,Central Academy of Technology and Arts,370462001806,Central Academy of Technology and Arts,Union,Monroe,34.9723,-80.5677,0,846.0,ccd,37179
+46,Union County Public Schools,Cuthbertson High,370462003093,Cuthbertson High,Union,Waxhaw,34.9758,-80.739,0,1900.0,ccd,37179
+47,Union County Public Schools,Forest Hills High,370462001792,Forest Hills High,Union,Marshville,34.9793,-80.4133,0,936.0,ccd,37179
+48,Union County Public Schools,Marvin Ridge High,370462002845,Marvin Ridge High,Union,Waxhaw,34.974,-80.7959,0,2050.0,ccd,37179
+49,Union County Public Schools,Monroe High,370462001301,Monroe High,Union,Monroe,34.9727,-80.5264,0,1099.0,ccd,37179
+50,Union County Public Schools,Parkwood High,370462001797,Parkwood High,Union,Monroe,34.902,-80.6314,0,1055.0,ccd,37179
+51,Union County Public Schools,Piedmont High,370462001799,Piedmont High,Union,Monroe,35.0954,-80.4915,0,1304.0,ccd,37179
+52,Union County Public Schools,Porter Ridge High School,370462002799,Porter Ridge High School,Union,Indian Trail,35.0906,-80.5739,0,1766.0,ccd,37179
+53,Union County Public Schools,South Providence,370462001284,South Providence,Union,Waxhaw,34.9215,-80.7412,0,110.0,ccd,37179
+54,Union County Public Schools,Sun Valley High,370462001803,Sun Valley High,Union,Monroe,35.0461,-80.6447,0,1383.0,ccd,37179
+55,Union County Public Schools,Union County Early College,370462002893,Union County Early College,Union,Monroe,35.0312,-80.6205,0,344.0,ccd,37179
+56,Union County Public Schools,Weddington High,370462002552,Weddington High,Union,Matthews,35.001232,-80.725525,0,1857.0,ccd,37179
+57,Cabarrus County Schools,Cabarrus Early College of Technology,370053003407,Cabarrus Early College of Technology,Cabarrus,Concord,35.417999,-80.613023,0,232.0,ccd,37025
+58,Cabarrus County Schools,Cabarrus-Kannapolis Early Coll,370053003159,Cabarrus-Kannapolis Early Coll,Cabarrus,Concord,35.4376,-80.6597,0,236.0,ccd,37025
+59,Cabarrus County Schools,Central Cabarrus High,370053000210,Central Cabarrus High,Cabarrus,Concord,35.3627,-80.5839,0,1323.0,ccd,37025
+60,Cabarrus County Schools,Concord High,370053000378,Concord High,Cabarrus,Concord,35.4334,-80.5824,0,1003.0,ccd,37025
+61,Cabarrus County Schools,Cox Mill High School,370053003083,Cox Mill High School,Cabarrus,Concord,35.395,-80.7289,0,1757.0,ccd,37025
+62,Cabarrus County Schools,Hickory Ridge High,370053002833,Hickory Ridge High,Cabarrus,Harrisburg,35.3078,-80.6349,0,1673.0,ccd,37025
+63,Cabarrus County Schools,Jay M Robinson High,370053002570,Jay M Robinson High,Cabarrus,Concord,35.363,-80.6614,0,1176.0,ccd,37025
+64,Cabarrus County Schools,Mount Pleasant High,370053000215,Mount Pleasant High,Cabarrus,Mount Pleasant,35.4076,-80.4821,0,896.0,ccd,37025
+65,Cabarrus County Schools,Northwest Cabarrus High,370053000216,Northwest Cabarrus High,Cabarrus,Concord,35.4506,-80.6622,0,1168.0,ccd,37025
+66,Cabarrus County Schools,Performance Learning Center-Concord,370053002975,Performance Learning Center,Cabarrus,Concord,35.38956,-80.651705,0,75.0,ccd,37025
+67,Cabarrus County Schools,West Cabarrus High,370053003482,West Cabarrus High,Cabarrus,Concord,35.40196,-80.647177,0,1863.0,ccd,37025
+68,Gaston County Schools,Ashbrook High,370162000663,Ashbrook High,Gaston,Gastonia,35.2431,-81.1272,0,1341.0,ccd,37071
+69,Gaston County Schools,Bessemer City High,370162000668,Bessemer City High,Gaston,Bessemer City,35.2972,-81.2814,0,548.0,ccd,37071
+70,Gaston County Schools,Cherryville High,370162000675,Cherryville High,Gaston,Cherryville,35.3897,-81.3799,0,508.0,ccd,37071
+71,Gaston County Schools,East Gaston High,370162000681,East Gaston High,Gaston,Mount Holly,35.3154,-81.0756,0,908.0,ccd,37071
+72,Gaston County Schools,Forestview High,370162002384,Forestview High,Gaston,Gastonia,35.1834,-81.1356,0,1116.0,ccd,37071
+73,Gaston County Schools,Gaston Early College High School,370162003217,Gaston Early College High School,Gaston,Dallas,35.312316,-81.190487,0,234.0,ccd,37071
+74,Gaston County Schools,Gaston Early College of Medical Sciences,370162003563,Gaston Early College of Medical Sciences,Gaston,Dallas,35.311209,-81.18912,0,155.0,ccd,37071
+75,Gaston County Schools,Gaston Virtual Academy,370162003433,Gaston Virtual Academy,Gaston,Gastonia,35.244876,-81.228722,0,323.0,ccd,37071
+76,Gaston County Schools,Highland Sch of Technology,370162002521,Highland Sch of Technology,Gaston,Gastonia,35.2804,-81.1907,0,528.0,ccd,37071
+77,Gaston County Schools,Hunter Huss High,370162000691,Hunter Huss High,Gaston,Gastonia,35.2406,-81.2069,0,1134.0,ccd,37071
+78,Gaston County Schools,North Gaston High,370162000702,North Gaston High,Gaston,Dallas,35.3344,-81.1775,0,1083.0,ccd,37071
+79,Gaston County Schools,South Point High,370162000711,South Point High,Gaston,Belmont,35.2229,-81.0387,0,983.0,ccd,37071
+80,Gaston County Schools,Stuart W Cramer High,370162003246,Stuart W Cramer High,Gaston,Belmont,35.2456,-81.0596,0,956.0,ccd,37071
+81,Gaston County Schools,Warlick Academy,370162002263,Warlick Academy,Gaston,Gastonia,35.282,-81.1338,0,153.0,ccd,37071
+82,Iredell-Statesville Schools,Agriculture and Science Early College,370231003432,Agriculture and Science Early College,Iredell,Olin,35.930408,-80.867739,0,266.0,ccd,37097
+83,Iredell-Statesville Schools,Career Academy and Technical School,370231003206,Career Academy and Technical School,Iredell,Troutman,35.71419,-80.887581,0,133.0,ccd,37097
+84,Iredell-Statesville Schools,Collaborative College for Technology,370231002776,Collaborative College for Technology,Iredell,Statesville,35.7835,-80.8931,0,241.0,ccd,37097
+85,Iredell-Statesville Schools,Crossroads Arts and Science Early Colleg,370231003087,Crossroads Arts Sciences Early College,Iredell,Statesville,35.7928,-80.8922,0,250.0,ccd,37097
+86,Iredell-Statesville Schools,Lake Norman High,370231002633,Lake Norman High,Iredell,Mooresville,35.5976,-80.9023,0,1964.0,ccd,37097
+87,Iredell-Statesville Schools,Monticello School,,,Iredell,Statesville,,,0,,manual,37097
+88,Iredell-Statesville Schools,North Iredell High,370231000990,North Iredell High,Iredell,Olin,35.93,-80.8687,0,989.0,ccd,37097
+89,Iredell-Statesville Schools,Northview Academy,370231002301,Northview Academy,Iredell,Statesville,35.805592,-80.882327,0,80.0,ccd,37097
+90,Iredell-Statesville Schools,Oakwood Middle IB School,,,Iredell,Statesville,35.787043,-80.871649,0,,manual,37097
+91,Iredell-Statesville Schools,South Iredell High,370231000994,South Iredell High,Iredell,Statesville,35.7173,-80.91,0,1675.0,ccd,37097
+92,Iredell-Statesville Schools,Statesville High,370231002303,Statesville High,Iredell,Statesville,35.7927,-80.892,0,889.0,ccd,37097
+93,Iredell-Statesville Schools,West Iredell High,370231000999,West Iredell High,Iredell,Statesville,35.7931,-80.9915,0,795.0,ccd,37097
+94,Lincoln County Schools,East Lincoln High,370268001110,East Lincoln High,Lincoln,Denver,35.4544,-81.0259,0,1090.0,ccd,37109
+95,Lincoln County Schools,Lincolnton High,370268001114,Lincolnton High,Lincoln,Lincolnton,35.47947,-81.260091,0,788.0,ccd,37109
+96,Lincoln County Schools,North Lincoln High,370268002673,North Lincoln High,Lincoln,Lincolnton,35.5336,-81.1197,0,1139.0,ccd,37109
+97,Lincoln County Schools,West Lincoln High,370268001124,West Lincoln High,Lincoln,Lincolnton,35.4852,-81.3897,0,733.0,ccd,37109
+98,Rowan-Salisbury Schools,Carson High,370405002882,Carson High,Rowan,China Grove,35.563,-80.5457,0,1135.0,ccd,37159
+99,Rowan-Salisbury Schools,East Rowan High,370405001616,East Rowan High,Rowan,Salisbury,35.5935,-80.4231,0,1072.0,ccd,37159
+100,Rowan-Salisbury Schools,North Rowan High,370405001625,North Rowan High,Rowan,Spencer,35.6974,-80.4297,0,592.0,ccd,37159
+101,Rowan-Salisbury Schools,Rowan Achievement Center,,,Rowan,Salisbury,,,0,,manual,37159
+102,Rowan-Salisbury Schools,Rowan Co Early College,370405003035,Rowan Co Early College,Rowan,Salisbury,35.637709,-80.480575,0,235.0,ccd,37159
+103,Rowan-Salisbury Schools,Salisbury High,370405002253,Salisbury High,Rowan,Salisbury,35.6644,-80.4847,0,1014.0,ccd,37159
+104,Rowan-Salisbury Schools,South Rowan High,370405001629,South Rowan High,Rowan,China Grove,35.5731,-80.61,0,989.0,ccd,37159
+105,Rowan-Salisbury Schools,Summit Virtual Academy,,,Rowan,Salisbury,35.686004,-80.479105,0,,manual,37159
+106,Rowan-Salisbury Schools,West Rowan High,370405001630,West Rowan High,Rowan,Mount Ulla,35.6993,-80.6431,0,1105.0,ccd,37159
+107,Kannapolis City Schools,A L Brown High,370243001039,A L Brown High,Cabarrus,Kannapolis,35.496282,-80.618839,0,1776.0,ccd,37025
+108,Mooresville Graded School District,Mooresville High School,370312001333,Mooresville High School,Iredell,Mooresville,35.5783,-80.8014,0,1972.0,ccd,37097
+109,Bradford Preparatory School,Bradford Preparatory School,370035603329,Bradford Preparatory School,Mecklenburg,Charlotte,35.34506,-80.720929,1,1534.0,ccd,37119
+110,Carolina International School,Carolina International School,370013302706,Carolina International School,Cabarrus,Concord,35.409155,-80.736813,1,769.0,ccd,37025
+111,Charlotte Lab School,Charlotte Lab School,370039103375,Charlotte Lab School,Mecklenburg,Charlotte,35.225632,-80.870974,1,1002.0,ccd,37119
+112,Charlotte Learning Academy,Charlotte Learning Academy,,,Mecklenburg,Charlotte,,,1,,manual,37119
+113,Charlotte Secondary School,Charlotte Secondary,370014302924,Charlotte Secondary,Mecklenburg,Charlotte,35.151916,-80.748969,1,174.0,ccd,37119
+114,Commonwealth High School,Commonwealth High,370038203336,Commonwealth High,Mecklenburg,Charlotte,35.20956,-80.758378,1,315.0,ccd,37119
+115,Community School of Davidson,Community School of Davidson,370013502736,Community School of Davidson,Mecklenburg,Davidson,35.507796,-80.852808,1,1572.0,ccd,37119
+116,Corvian Community School,Corvian Community School,370032703258,Corvian Community School,Mecklenburg,Charlotte,35.363583,-80.773962,1,1284.0,ccd,37119
+117,Invest Collegiate,Invest Collegiate Transform,370033303305,Invest Collegiate Transform,Mecklenburg,Charlotte,35.225632,-80.870974,1,,ccd,37119
+118,Invest Collegiate - Imagine,IC Imagine,,,Mecklenburg,Charlotte,,,1,,manual,37119
+119,Lake Norman Charter,Lake Norman Charter,370006402399,Lake Norman Charter,Mecklenburg,Huntersville,35.3907,-80.8357,1,2212.0,ccd,37119
+120,Langtree Charter Academy,Langtree Charter Academy,370033103287,Langtree Charter Academy,Iredell,Mooresville,35.54131,-80.86524,1,1640.0,ccd,37097
+121,Lincoln Charter School,Lincoln Charter School,370006202393,Lincoln Charter School,Lincoln,Denver,35.486665,-80.997862,1,2272.0,ccd,37109
+122,Mountain Island Charter,Mountain Island Charter School,370031703184,Mountain Island Charter School,Gaston,Mt. Holly,35.359203,-80.988678,1,1746.0,ccd,37071
+123,Piedmont Community Charter,Piedmont Community Charter School,370010402520,Piedmont Community Charter School,Gaston,Gastonia,35.228232,-81.153413,1,1940.0,ccd,37071
+124,Pine Lake Preparatory,Pine Lake Preparatory,370014502926,Pine Lake Preparatory,Iredell,Mooresville,35.535355,-80.845521,1,1885.0,ccd,37097
+125,Pioneer Springs Community School,Pioneer Springs Community School,370035903337,Pioneer Springs Community School,Mecklenburg,Charlotte,35.34776,-80.822408,1,567.0,ccd,37119
+126,Queen's Grant Community School,Queen's Grant Community School,370012702612,Queen's Grant Community School,Mecklenburg,Mint Hill,35.165544,-80.663899,1,1341.0,ccd,37119
+127,Socrates Academy,Socrates Academy,370013702786,Socrates Academy,Mecklenburg,Matthews,35.0729,-80.7289,1,947.0,ccd,37119
+128,Stewart Creek High School,Stewart Creek High,370037403333,Stewart Creek High,Mecklenburg,Charlotte,35.237039,-80.885907,1,335.0,ccd,37119
+129,Sugar Creek Charter,Sugar Creek Charter,370008902472,Sugar Creek Charter,Mecklenburg,Charlotte,35.259042,-80.798175,1,1573.0,ccd,37119
+130,The College Preparatory and Leadership A,College Prep and Leadership Academy,,,Mecklenburg,Charlotte,,,1,,manual,37119
+131,The Math and Science Academy of Charlott,TMSA Charlotte,370039203365,TMSA Charlotte,Mecklenburg,Charlotte,35.327135,-80.772512,1,745.0,ccd,37119
+132,Union Academy Charter School,Union Academy,370011202551,Union Academy,Union,Monroe,34.991185,-80.580515,1,2193.0,ccd,37179
+133,Union Preparatory Academy at Indian Trai,Union Prep Academy at Indian Trail,370040103400,Union Prep Academy at Indian Trail,Union,Indian Trail,35.083719,-80.6483,1,1181.0,ccd,37179
+134,Valor Preparatory Academy,Valor Preparatory Academy,370034703281,Valor Preparatory Academy,Cabarrus,Concord,35.409072,-80.668832,1,804.0,ccd,37025

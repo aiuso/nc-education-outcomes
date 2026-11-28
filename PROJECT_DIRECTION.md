@@ -11,3 +11,10 @@ Research questions, in priority order:
 
 Caveat to state: correlation, not causation (selection into schools and majors).
 Deliverables: SQL analysis, Tableau Public dashboard (CSV exports from DBeaver), README / LinkedIn write-up.
+
+## Update (Nov 27, 2026): debt-to-earnings flips the answer
+On debt_to_earnings_4yr (623 bachelor's programs), eta-squared: school 0.59, major family (cip2) 0.24.
+Working headline: "What you study sets your pay; where you go sets your debt."
+Query: sql/stats_eta_squared.sql
+Variance decomposition (adjusted R², individual majors vs schools, 623 programs; scripts/variance_decomp.py):
+earnings major 0.62 vs school 0.33; debt school 0.67 vs major 0.14; DtE school 0.55 vs major 0.30.

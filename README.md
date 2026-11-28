@@ -8,17 +8,17 @@ Built Nov 25 to 26, 2026. Every file here covers North Carolina institutions onl
 | Path | What it holds |
 |---|---|
 | `clean/` | Star-schema CSVs, ready for `COPY` into Postgres (the tables are listed below) |
-| `sql/trades.sql` | Run after `load.sql`. Loads `dim_trade_program` and `fact_occupation_wage_nc`, then builds the trade-vs-bachelor views (`mart.v_trade_vs_bachelor` and helpers). |
-| `sql/load.sql` | Creates `mart.*` tables with types and primary keys, then runs `\copy` on every CSV. Tested on Postgres 16: every table loaded without errors. |
+| `sql/load.sql` | Rebuilds the `mart` schema from scratch: creates every table with types and primary keys, runs `\copy` on every CSV, then runs `views.sql`. Tested on Postgres 16. |
+| `sql/views.sql` | The analysis views (below). Safe to rerun on its own. |
+| `SQL_EXERCISES.md` | Practice queries for the "major vs school" question |
 | `raw_nc/ipeds/` | IPEDS HD, IC_AY, SFA, GR and GR200 rows for NC, all original columns, plus a `FILE_YEAR` column |
 | `raw_nc/scorecard/` | Scorecard `MERGED*_PP.csv` (30 years) and field-of-study files (10), NC rows only, original columns. `data.yaml` is Scorecard's own data dictionary. |
-| `raw_nc/bls_oews/` | NC rows of the BLS OEWS May 2025 state file for the 36 occupations used here |
 | `raw_nc/fred/` | NCUR and CPIAUCSL as downloaded |
 | `scripts/etl_nc.py` | Rebuilds `clean/` from the landing files (`python -I etl_nc.py --landing DIR --out DIR`). The landing folder holds `ipeds/*.zip`, `fred/*.csv` and `scorecard/*.csv`. |
 | `scripts/filter_sc.py` | Cuts the full Scorecard CSVs down to NC rows. The full files total about 4 GB; the NC rows are about 120 MB. |
 | `load_log.csv` | SHA-256 hash, size and timestamp for every input file |
 
-Conventions: money is **nominal** dollars. Convert to real 2024 dollars in views with `dim_year.cpi_factor_2024`. Empty cells are NULL. Scorecard privacy-suppressed cells (`PrivacySuppressed`, or `PS` in newer files) are NULL and listed in `suppressed_cols` (or flagged with `is_suppressed`). Fix, Nov 26: the ETL only recognised `PrivacySuppressed`, but every Scorecard file here writes `PS`, so the flags were empty. Values were already NULL and are unchanged. `fact_field_outcomes` has been rebuilt with correct flags; `fact_aid_debt`, `fact_repayment`, `fact_net_price`, `fact_earnings_inst` and `fact_completion_scorecard` still need a full ETL rerun to get theirs. They are never zero. Shares and rates are 0 to 1, except where a column note says otherwise.
+Conventions: money is **nominal** dollars. Convert to real 2024 dollars in views with `dim_year.cpi_factor_2024`. Empty cells are NULL. Scorecard `PrivacySuppressed` cells are NULL and listed in `suppressed_cols` (or flagged with `is_suppressed`). They are never zero. Shares and rates are 0 to 1, except where a column note says otherwise.
 
 ## Sources
 
@@ -26,7 +26,6 @@ Conventions: money is **nominal** dollars. Convert to real 2024 dollars in views
 |---|---|---|
 | College Scorecard, all data files | `College_Scorecard_Raw_Data_11022026.zip` from https://collegescorecard.ed.gov/data/ | MERGED 1996-97 to 2025-26; field of study 2014-15/2015-16 pooled to 2022-23/2023-24 pooled, plus most recent |
 | IPEDS complete data files | https://nces.ed.gov/ipeds/datacenter/data/ (HD, ICyyyy_AY, SFAyyzz, GRyyyy, GR200_yy) | HD 2002-2024, IC_AY 2000-2023, SFA 2001-02 to 2022-23, GR 2000-2023, GR200 2008-2023 |
-| BLS OEWS, May 2025 state file | `oesm25st.zip` from https://www.bls.gov/oes/special-requests/oesm25st.zip (fetched through the built-in browser; bls.gov blocks the cloud workspace) | May 2025 only |
 | FRED NCUR | https://fred.stlouisfed.org/series/NCUR | Jan 1976 to Oct 2026 |
 | FRED CPIAUCSL | https://fred.stlouisfed.org/series/CPIAUCSL | used for July-to-June academic years through 2024-25 |
 
@@ -35,13 +34,13 @@ Conventions: money is **nominal** dollars. Convert to real 2024 dollars in views
 ### Dimensions
 
 **dim_institution** (289 rows; key `unitid`). 243 schools come from IPEDS HD 2002-2024 (`source = ipeds_hd`), taking attributes from their latest year. Another 46 appear only in Scorecard 1996-2001 (`source = scorecard_only`); most are small schools that closed before 2002.
-`opeid6`, `name`, `city`, `county`, `sector` (UNC System, NCCCS, private nonprofit, for-profit, public other, administrative unit), `level` (4-year, 2-year, less-than-2-year), `degree_granting`, `carnegie_basic_2021` (IPEDS C21BASIC code), `hbcu`, `system_name`, `latitude`, `longitude`, `first_year` and `last_year` (first and last file year in which the school appears).
-Sector rule: public schools whose IPEDS system name is "University of North Carolina" are UNC System. Other public 2-year schools are NCCCS. The UNC System Office is tagged `administrative unit`.
+`opeid6`, `name`, `city`, `county`, `sector` (UNC System, NCCCS, private nonprofit, for-profit, public other, administrative unit, not reported), `level` (4-year, 2-year, less-than-2-year), `degree_granting`, `carnegie_basic_2021` (IPEDS C21BASIC code), `hbcu`, `system_name`, `latitude`, `longitude`, `first_year` and `last_year` (first and last file year in which the school appears).
+Sector rule: public schools whose IPEDS system name is "University of North Carolina" are UNC System. Other public 2-year schools are NCCCS. The UNC System Office is tagged `administrative unit`. Attributes come from the latest year in which the school reported a control type. 5 satellite or extension sites never did (IPEDS sector 99) and are tagged `not reported`.
 Check: 2024 has 138 degree-granting NC schools (16 UNC, 58 NCCCS, 50 private nonprofit, 12 for-profit, plus the System Office and 1 other public). Per-year counts are in `qa_nc_institution_counts.csv`.
 
 **dim_year** (1980-2026; key `acad_year`; 2008 means 2008-09). `nc_unemp_rate` is the July-to-June mean of NCUR; `cpi_u_avg` is the July-to-June mean of CPI-U. `cpi_factor_2024` is the calendar-2024 CPI average divided by `cpi_u_avg`, so multiply nominal dollars by it to get 2024 dollars. `shock` is dotcom (2001), great_recession (2008, 2009), covid (2020) or none. A year is left NULL until all 12 months exist.
 
-**dim_income_band** (`band_id` 1 to 5: $0-30k, $30-48k, $48-75k, $75-110k, $110k+). **dim_credential** (`credlev` 1 to 8, Scorecard labels). **dim_trade_program** (28 rows; key `trade_id`). Hand-built map from trade programs (electrician, HVAC, welding, LPN, radiography, dental hygiene and so on) to a Scorecard 4-digit CIP, the credential level the program usually is (`primary_credlev`), and a BLS SOC occupation code. `cip4_shared_with` lists trades that sit in the same 4-digit CIP, so their Scorecard numbers are identical. **dim_field** (337 CIP 4-digit codes in the NC field-of-study files). It has `title`, `cip2`, and `stem_flag_approx`, which is based only on the CIP 2-digit family. Swap in the DHS STEM list if you need a precise flag.
+**dim_income_band** (`band_id` 1 to 5: $0-30k, $30-48k, $48-75k, $75-110k, $110k+). **dim_credential** (`credlev` 1 to 8, Scorecard labels). **dim_field** (337 CIP 4-digit codes in the NC field-of-study files). It has `title`, `cip2`, and `stem_flag_approx`, which is based only on the CIP 2-digit family. Swap in the DHS STEM list if you need a precise flag.
 
 ### Facts
 
@@ -55,10 +54,20 @@ Check: 2024 has 138 degree-granting NC schools (16 UNC, 58 NCCCS, 50 private non
 | fact_completion | unitid × gr_file_year | 150% rates for the bachelor's cohort (4-year) and full 2-year cohort, transfer-out rates, 200% rates, `entry_cohort_4yr` = file year - 6, `entry_cohort_2yr` = file year - 3 | IPEDS GR, GR200 | 2000-2023 files, roughly 1994-2020 entry cohorts |
 | fact_completion_scorecard | unitid × sc_data_year | C150_4, C150_L4, C200_4, C200_L4 | Scorecard | cross-check for the IPEDS rates |
 | fact_earnings_inst | unitid × sc_data_year × years_after_entry (6 to 11) | median, mean, share earning above a high-school graduate, count | Scorecard | 2003-2022 data years; median at 6 years has 1,583 rows, at 10 years 1,276 |
-| fact_field_outcomes | unitid × cip4 × credlev × fos_file | completers (IPEDSCOUNT1/2), median and mean Stafford/Grad PLUS debt, Parent PLUS debt, 10-year payment, and median earnings at 1, 2, 4, 5 and 7 years with counts | Scorecard field of study | 10 releases, 70,722 rows. Each release pools 2 completion cohorts (`pooled_completion_cohorts`, `first_cohort_year`). |
-| fact_occupation_wage_nc | soc_code × oews_year | NC employment, annual mean and 10th/25th/median/75th/90th percentile wages, relative standard errors | BLS OEWS | May 2025, 36 occupations (the trades below plus all occupations) |
-| agg_trade_vs_bachelor | trade × credlev | Export of `mart.v_trade_vs_bachelor` for Tableau (see Trades section) | derived | 53 rows; filter `is_primary_credential` for one row per trade |
+| fact_field_outcomes | unitid × cip4 × credlev × fos_file | completers (IPEDSCOUNT1/2), median and mean Stafford/Grad PLUS debt, Parent PLUS debt, 10-year payment, and median earnings at 1, 2, 4, 5 and 7 years with counts. `earn_count_gt_hs_*` are **counts** of graduates earning more than a high-school graduate; divide by `earn_count_wne_*` to get a share. | Scorecard field of study | 10 releases, 70,722 rows. Each release pools 2 completion cohorts (`pooled_completion_cohorts`, `first_cohort_year`). |
 | fact_nc_unemployment_monthly | month | NC unemployment rate, seasonally adjusted | FRED NCUR | 1976-01 to 2026-10 |
+
+## Analysis views (`sql/views.sql`)
+
+| View | One row per | What it adds |
+|---|---|---|
+| `v_price_real` | school × year | Sticker tuition, room and board, and cost of attendance in 2024 dollars, plus sector and shock label |
+| `v_net_price_real` | school × year × income band × source | Net price in 2024 dollars with the income-band label |
+| `v_field_latest` | school × major × credential (latest release) | Median debt and earnings at 1, 4 and 5 years; share earning more than a HS grad; `debt_to_earnings_4yr`; `payback_years_4yr`; `at_risk` (ratio above 0.8). Dollars are nominal, since everyone in the release is one cohort. |
+| `v_school_value` | school | Latest 10-year earnings and completer debt in 2024 dollars, debt-to-earnings, payback years, and the latest 150% graduation rate |
+
+Payback years = debt ÷ (10% × (earnings − $22,590)), where $22,590 is 150% of the 2024 federal poverty guideline for one person (the income-driven repayment rule). Interest is ignored. The result is NULL when earnings are below $22,590. Averages of payback years are skewed by programs whose earnings sit just above that line, so use medians.
+`v_school_value` pairs the completer debt and the 10-year earnings reported in the same Scorecard data year. Those describe different cohorts, so treat the ratio as indicative.
 
 ## Coverage gaps and caveats
 
@@ -72,16 +81,7 @@ Check: 2024 has 138 degree-granting NC schools (16 UNC, 58 NCCCS, 50 private non
 8. **Community college transfer paths are not tracked in any file.** They need the modeled cohort described in the plan.
 9. **No NC-level student debt time series exists in these sources yet.** See gap 1.
 
-## Trades vs bachelor's (added Nov 26, 2026)
-
-`mart.v_trade_vs_bachelor` puts each trade program's NC certificate and associate results next to the same-field bachelor's (where one exists, such as the BSN), all NC bachelor's, and the NC wage for the matching occupation. Measures: completers, earnings 1 and 5 years after completion, federal loan debt at completion (borrowers only), debt-to-earnings, and the share of students who borrow at the schools offering the program.
-
-How to read it:
-
-1. **"Typical" means a count-weighted average of program medians**, not a true median. Scorecard publishes medians per school program only.
-2. **Coverage columns matter.** `earn5_coverage` is the share of completers whose program published 5-year earnings. `earnings_quality` / `debt_quality` say `ok`, `thin` (fewer than 3 programs, or under 25% coverage) or `no published ...`.
-3. **Debt is thin for nearly every trade.** Only about 8 to 20% of students at the offering schools borrow, so most programs fall below Scorecard's privacy threshold. Debt figures describe the few borrowers, not the typical student.
-4. **4-digit CIP pools trades together.** Scorecard cannot separate radiography from sonography, respiratory therapy, surgical tech and paramedic (all CIP 51.09); welding from machining (48.05); auto from diesel (47.06); dental hygiene from dental assisting (51.06, though hygiene is mostly the associate level and assisting the certificate); medical assisting from PTA (51.08); electrician from lineworker (46.03). The OEWS wage column is the only measure that differs within those groups.
-5. **Scorecard and OEWS measure different things.** Scorecard: early-career earnings of federal aid recipients, including part-time work (this is why dental hygiene shows about $50k at 5 years against an NC occupation median near $98k). OEWS: annualised wages of everyone in the occupation at any experience level. Don't compute a premium between them; show them side by side.
-6. **Large blind spots.** Registered apprenticeships (ApprenticeshipNC) and NCCCS non-credit continuing-education programs (most CDL, lineworker, BLET and EMT-basic training) are not in IPEDS or Scorecard at all. No public source gives NC apprenticeship completers' earnings, so they are not in the warehouse.
-7. Earnings are nominal and come from the most-recent Scorecard release; the 1-year and 5-year measures describe different, earlier completion cohorts.
+## Time labels for the analysis charts (added Nov 28, 2026)
+- Bachelor's charts (v_field_latest): Scorecard most-recent field-of-study release (Nov 2026). Debt: 2022-23 & 2023-24 completers (per file name; confirm). Earnings: measured in CY2022 and CY2023 (per Scorecard FoS documentation), so 4-year earnings ≈ 2017-18/2018-19 completers and 5-year ≈ 2016-17/2017-18 (inferred).
+- Trades sheet: same release, 5-year earnings; occupation wages BLS OEWS May 2025.
+- Debt and earnings describe different graduating cohorts; dollars are nominal.

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charlotte high schools to UNC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a newspaper graphics desk, calm and exact.
+   IDEA: a survey map with its legend in the margin, routes drawn in magenta.
+   PICTURE: the state with routes from the Charlotte region to each UNC campus, then a zoomed sheet of high schools.
+   COLOUR and TYPE: sea, land, contour brown, ink, route magenta; Overpass 800 for titles, Overpass for text.
+   LAYOUT: finding and figures, then the two map sheets with controls above them, then the school table and notes. */
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#16303b);--core:light-dark(#f1eedb,#1f3d4a);--line:light-dark(#a8551b,#c98a5a);--ink:light-dark(#13242e,#e9f1f3);--mute:light-dark(#4d5f68,#a9bcc3);--route:light-dark(#d6127e,#ff5fae);--dot:light-dark(#13242e,#e9f1f3);--panel:light-dark(#ffffff,#10252e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 12px;text-wrap:balance;max-width:24ch}
+h2{font-weight:800;font-size:24px;line-height:1.15;margin:0 0 10px}
+p{margin:0 0 12px;max-width:68ch}.mute{color:var(--mute)}.small{font-size:13px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}
+.figs div{background:var(--panel);padding:14px 16px;border-radius:6px}
+.figs b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;margin:8px 0 16px}
+label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+select{font:16px Overpass,system-ui;min-height:44px;padding:6px 10px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+select:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+.maps{display:grid;align-items:start;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+@media(max-width:860px){.maps{grid-template-columns:minmax(0,1fr)}}
+.sheet{background:var(--panel);border-radius:6px;padding:12px}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+#state{aspect-ratio:2.1/1;min-height:0;width:100%}#region{aspect-ratio:1/1;min-height:0;width:100%}@media(max-width:600px){#state{aspect-ratio:1.5/1}}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.tip{position:fixed;pointer-events:none;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.4;max-width:260px;box-shadow:0 4px 14px rgb(0 0 0/.15);display:none;z-index:5}
+table{border-collapse:collapse;width:100%;background:var(--panel);border-radius:6px;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid color-mix(in srgb,var(--line) 25%,transparent);text-align:left}
+th{font-size:13px;color:var(--mute);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{display:inline-block;height:8px;border-radius:0 4px 4px 0;background:var(--route);vertical-align:middle;margin-right:6px}
+.scroll{overflow-x:auto;max-height:620px;overflow-y:auto}
+ul{padding-left:20px;max-width:72ch}li{margin-bottom:6px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<section class="band">
+<h1 id="title">Where Charlotte-area high schools send their UNC freshmen</h1>
+<p id="lede" class="mute"></p>
+<div class="figs" id="figs"></div>
+<div class="ctl">
+<label>UNC campus<select id="campus"></select></label>
+<label>Entering class<select id="year"></select></label>
+<label>County<select id="county"></select></label>
+</div>
+<div class="maps">
+<div class="sheet"><h2>Routes to each campus</h2><div class="fig" id="state"><svg role="img" aria-label="Map of North Carolina with routes from the Charlotte region to UNC campuses"></svg></div>
+<div class="leg"><span>Line width = new first-time freshmen from the selected counties, all high school types. Hover a route for the count.</span></div></div>
+<div class="sheet"><h2>Public high schools</h2><div class="fig" id="region"><svg role="img" aria-label="Map of Charlotte-area high schools"></svg></div>
+<div class="leg" id="rleg"></div></div>
+</div>
+</section>
+<section class="band">
+<h2 id="ttitle">High schools ranked</h2>
+<div class="scroll"><table class="stack" id="tbl"><thead><tr><th>High school</th><th>County</th><th class="n">Freshmen at UNC campuses</th><th class="n">At UNC Charlotte</th><th class="n">UNC Charlotte share</th><th class="n">UNC admit rate</th></tr></thead><tbody></tbody></table></div>
+</section>
+<section class="band">
+<h2>What this data covers, and what it misses</h2>
+<ul>
+<li><b>Sources:</b> UNC System dashboards, pulled Nov 26, 2026. High school counts come from Freshmen Admissions and Performance (Applied, Admitted, Enrolled), by NC public high school. Campus routes come from Enrollment, Where Students Come From (new first-time freshmen by county of origin), so they also include private and home school students. School locations are from the NCES Common Core of Data, 2023.</li>
+<li><b>High schools have totals and UNC Charlotte only.</b> The dashboard limits automated requests, so campus-by-campus detail is at county level. Full 16-campus detail exists for 8 CMS schools in the tables.</li>
+<li><b>Only UNC campuses.</b> NC community colleges, NC private colleges (Davidson, Queens, Wingate, Duke, Elon and others) and every out-of-state college are missing. For a typical Charlotte school that is most of its college-going graduates, so read this as "UNC share," not "where students go."</li>
+<li><b>Only public high schools.</b> Private schools and home schools are not in the high school list. York and Lancaster County, SC schools are out-of-state for UNC and are not named.</li>
+<li><b>Counts include all first-time freshmen</b> from a school, not only that spring's graduates. Small cells are not suppressed, so a single student moves a share a lot at small schools.</li>
+<li><b>Schools open and close.</b> New schools (for example Ballantyne Ridge) only have recent years. Early colleges send many students to their partner community college first, which this data cannot show.</li>
+</ul>
+</section>
+<div class="tip" id="tip"></div>
+<script>
+{
+const DATA=/*DATA*/null, GEO=/*GEO*/null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const fmt=n=>Math.round(n).toLocaleString('en-US'), pct=x=>isFinite(x)?(x*100).toFixed(0)+'%':'–';
+const UNCC=199139, campById=new Map(DATA.campus.map(c=>[c.unitid,c])), hsById=new Map(DATA.hs.map(h=>[h.hs_id,h]));
+const years=[...new Set(DATA.tot.map(r=>r[1]))].sort();
+const counties=[...new Set(DATA.hs.map(h=>h.county))].sort();
+const $=id=>document.getElementById(id);
+$('campus').closest('label').remove();
+$('year').innerHTML=years.slice().reverse().map(y=>`<option>${y}</option>`).join('')+`<option value="last3">${years.at(-3)}–${years.at(-1)} combined</option>`;
+$('county').innerHTML='<option value="">All seven counties</option>'+counties.map(c=>`<option>${esc(c)}</option>`).join('');
+const st={year:String(years.at(-1)),county:''};
+const yset=()=>st.year==='last3'?new Set(years.slice(-3)):new Set([+st.year]);
+function agg(){
+  const ys=yset(), byHs=new Map(), byCamp=new Map();
+  const inC=h=>!st.county||h.county===st.county;
+  for(const [h,y,ap,ad,en] of DATA.tot){if(!ys.has(y))continue;const hs=hsById.get(h);if(!hs||!inC(hs))continue;
+    let o=byHs.get(h);if(!o)byHs.set(h,o={en:0,ap:0,ad:0,uncc:0});o.en+=en;o.ap+=ap;o.ad+=ad;}
+  for(const [h,y,en] of DATA.uncc){if(!ys.has(y))continue;const o=byHs.get(h);if(o)o.uncc+=en;}
+  for(const [c,u,y,n] of DATA.cc){if(!ys.has(y)||(st.county&&c!==st.county))continue;byCamp.set(u,(byCamp.get(u)||0)+n);}
+  return {byHs,byCamp};
+}
+const tip=$('tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.display='block';tip.style.left=Math.min(e.clientX+14,innerWidth-270)+'px';tip.style.top=(e.clientY+14)+'px'}
+function hideTip(){tip.style.display='none'}
+function proj(b,W,H,pad){const [x0,y0,x1,y1]=b,k=Math.cos((y0+y1)/2*Math.PI/180);const s=Math.min((W-2*pad)/((x1-x0)*k),(H-2*pad)/(y1-y0));const ox=(W-(x1-x0)*k*s)/2,oy=(H-(y1-y0)*s)/2;return (lon,lat)=>[ox+(lon-x0)*k*s,oy+(y1-lat)*s]}
+const path=(p,P)=>p.map(poly=>poly.map(r=>'M'+r.map(c=>P(c[0],c[1]).map(v=>v.toFixed(1)).join(',')).join('L')+'Z').join('')).join('');
+const shareFill=x=>`color-mix(in oklab,var(--route) ${Math.round(12+88*Math.min(1,x/0.5))}%,var(--panel))`;
+function drawState(A){
+  const s=$('state').querySelector('svg'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const P=proj([-84.4,33.8,-75.4,36.65],W,H,8);
+  let g=`<rect width="${W}" height="${H}" fill="var(--sea)"/>`+GEO.states.filter(x=>x.id!=='37').map(x=>`<path d="${path(x.p,P)}" fill="var(--land)" fill-opacity=".45" stroke="var(--line)" stroke-opacity=".4" stroke-width=".8"/>`).join('');
+  g+=GEO.counties.filter(c=>c.id.startsWith('37')).map(c=>`<path d="${path(c.p,P)}" fill="${c.core&&(!st.county||c.name===st.county)?'var(--core)':'var(--land)'}" stroke="var(--line)" stroke-opacity=".35" stroke-width=".6"/>`).join('');
+  const src=DATA.hs.filter(h=>h.latitude!=null&&(!st.county||h.county===st.county));
+  const [ox,oy]=P(src.reduce((a,h)=>a+h.longitude,0)/src.length, src.reduce((a,h)=>a+h.latitude,0)/src.length);
+  const tot=[...A.byCamp.values()].reduce((a,b)=>a+b,0), mx=Math.max(1,...A.byCamp.values());
+  for(const c of [...DATA.campus].sort((a,b)=>(A.byCamp.get(a.unitid)||0)-(A.byCamp.get(b.unitid)||0))){const n=A.byCamp.get(c.unitid)||0;if(!n)continue;
+    const [x,y]=P(c.longitude,c.latitude),w=Math.max(1,16*Math.sqrt(n/mx)),qx=(ox+x)/2,qy=(oy+y)/2-Math.hypot(x-ox,y-oy)*.18;
+    g+=`<path class="arc" data-u="${c.unitid}" d="M${ox.toFixed(1)},${oy.toFixed(1)}Q${qx.toFixed(1)},${qy.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}" fill="none" stroke="var(--route)" stroke-opacity=".75" stroke-width="${w.toFixed(1)}" stroke-linecap="round"/>`}
+  g+=`<circle cx="${ox}" cy="${oy}" r="6" fill="var(--ink)" stroke="var(--panel)" stroke-width="2"/>`;
+  for(const c of DATA.campus){const [x,y]=P(c.longitude,c.latitude),n=A.byCamp.get(c.unitid)||0;
+    g+=`<g class="arc" data-u="${c.unitid}"><circle cx="${x}" cy="${y}" r="12" fill="transparent"/><rect x="${x-5}" y="${y-5}" width="10" height="10" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/></g>`;
+    if(W>520&&n/tot>=.05)g+=`<text x="${x+9}" y="${y-8}" font-size="13" font-weight="600" fill="var(--ink)" paint-order="stroke" stroke="var(--land)" stroke-width="3">${esc(c.name)} ${pct(n/tot)}</text>`}
+  s.innerHTML=g;
+  s.querySelectorAll('.arc').forEach(el=>{const u=+el.dataset.u,c=campById.get(u),n=A.byCamp.get(u)||0;
+    el.onmousemove=e=>showTip(e,`<b>${esc(c.name)}</b><br>${fmt(n)} new first-time freshmen from ${st.county?esc(st.county)+' County':'the seven counties'}<br>${pct(n/tot)} of the region's UNC freshmen`);el.onmouseleave=hideTip});
+  return tot;
+}
+function drawRegion(A){
+  const s=$('region').querySelector('svg'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const hs=DATA.hs.filter(h=>h.latitude!=null&&(!st.county||h.county===st.county));
+  const lo=Math.min(...hs.map(h=>h.longitude)),hi=Math.max(...hs.map(h=>h.longitude)),la=Math.min(...hs.map(h=>h.latitude)),ha=Math.max(...hs.map(h=>h.latitude));
+  const P=proj([lo-.05,la-.05,hi+.05,ha+.05],W,H,10);
+  let g=`<rect width="${W}" height="${H}" fill="var(--land)"/>`+GEO.counties.map(c=>`<path d="${path(c.p,P)}" fill="${c.core?'var(--core)':'var(--land)'}" stroke="var(--line)" stroke-opacity=".55" stroke-width="1"/>`).join('');
+  const mx=Math.max(1,...[...A.byHs.values()].map(o=>o.en));
+  const items=hs.map(h=>({h,o:A.byHs.get(h.hs_id)})).filter(d=>d.o&&d.o.en>0).sort((a,b)=>b.o.en-a.o.en);
+  for(const {h,o} of items){const [x,y]=P(h.longitude,h.latitude),r=Math.max(3,17*Math.sqrt(o.en/mx));
+    g+=`<circle class="hs" data-h="${h.hs_id}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${shareFill(o.uncc/o.en)}" stroke="var(--ink)" stroke-opacity=".5" stroke-width="1"/>`}
+  if(W>420)for(const c of GEO.counties.filter(c=>c.core&&(!st.county||c.name===st.county))){const pts=c.p.flat(2);const cx=pts.reduce((a,p)=>a+p[0],0)/pts.length,cy=pts.reduce((a,p)=>a+p[1],0)/pts.length;const [x,y]=P(cx,cy);if(x>20&&x<W-20&&y>14&&y<H-6)g+=`<text x="${x}" y="${y}" text-anchor="middle" font-size="13" font-weight="600" fill="var(--line)" paint-order="stroke" stroke="var(--panel)" stroke-width="3">${esc(c.name)}</text>`}
+  s.innerHTML=g;
+  s.querySelectorAll('.hs').forEach(el=>{const h=hsById.get(+el.dataset.h),o=A.byHs.get(h.hs_id);
+    el.onmousemove=e=>showTip(e,`<b>${esc(h.hs_name)}</b><br><span class="mute">${esc(h.district)} · ${esc(h.county)} Co.</span><br>${fmt(o.en)} freshmen at UNC campuses<br>${fmt(o.uncc)} at UNC Charlotte (${pct(o.uncc/o.en)})<br>${pct(o.ad/o.ap)} of UNC applications admitted`);el.onmouseleave=hideTip});
+  $('rleg').innerHTML=`<span>Circle size = freshmen at any UNC campus.</span><span>Colour = share at UNC Charlotte: <svg width="120" height="10" aria-hidden="true">${[0,.1,.2,.3,.4,.5].map((v,i)=>`<rect x="${i*20}" width="19" height="10" fill="${shareFill(v)}"/>`).join('')}</svg> 0% to 50%+</span>`;
+}
+function render(){
+  const A=agg();const tot=drawState(A);drawRegion(A);
+  const where=st.county?`${st.county} County`:'the Charlotte region';
+  const yl=st.year==='last3'?`Fall ${years.at(-3)}–${years.at(-1)}`:`Fall ${st.year}`;
+  const ranked=[...A.byCamp.entries()].sort((a,b)=>b[1]-a[1]);
+  if(ranked.length){const [u,n]=ranked[0],[u2,n2]=ranked[1]||[0,0];
+    $('title').textContent=`${campById.get(u).name} takes ${pct(n/tot)} of ${where}'s UNC freshmen, ${campById.get(u2)?campById.get(u2).name+' is next at '+pct(n2/tot):''}`;}
+  $('lede').textContent=`${yl}. First-time freshmen at the 16 UNC universities from Mecklenburg, Union, Cabarrus, Gaston, Iredell, Lincoln and Rowan counties, by campus and by public high school. Community colleges, private colleges and out-of-state schools are not in this data.`;
+  const v=[...A.byHs.values()], en=v.reduce((a,o)=>a+o.en,0), un=v.reduce((a,o)=>a+o.uncc,0), ap=v.reduce((a,o)=>a+o.ap,0), ad=v.reduce((a,o)=>a+o.ad,0);
+  const figs=[[fmt(tot),'new UNC freshmen from these counties'],[fmt(en),'of them from the public high schools mapped'],[pct(un/en),'of those went to UNC Charlotte'],[pct(ad/ap),'of their UNC applications admitted']];
+  $('figs').innerHTML=figs.map(([b,t])=>`<div><b>${esc(b)}</b><span class="mute small">${esc(t)}</span></div>`).join('');
+  const rows=DATA.hs.map(h=>({h,o:A.byHs.get(h.hs_id)})).filter(d=>d.o&&d.o.en>0).sort((a,b)=>b.o.en-a.o.en);
+  const mx=Math.max(1,...rows.map(d=>d.o.en));
+  $('ttitle').textContent=`Public high schools ranked by freshmen sent to UNC campuses, ${yl}`;
+  $('tbl').querySelector('tbody').innerHTML=rows.map(({h,o})=>`<tr><td>${esc(h.hs_name)}</td><td>${esc(h.county)}</td><td class="n"><span class="bar" style="width:${(60*o.en/mx).toFixed(0)}px"></span>${fmt(o.en)}</td><td class="n">${fmt(o.uncc)}</td><td class="n">${pct(o.uncc/o.en)}</td><td class="n">${pct(o.ad/o.ap)}</td></tr>`).join('');
+}
+['year','county'].forEach(id=>$(id).onchange=e=>{st[id]=e.target.value;render()});
+const ro=new ResizeObserver(()=>render());ro.observe($('state'));ro.observe($('region'));
+render();
+}
+</script>
+</body></html>

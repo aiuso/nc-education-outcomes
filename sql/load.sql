@@ -1,15 +1,17 @@
--- Load NC degree warehouse CSVs into Postgres (staging-ready types).
--- Run from the folder that holds clean/:  psql -d yourdb -f sql/load.sql
+-- Load NC degree warehouse CSVs into Postgres.
+-- Run from the folder that holds clean/:  psql -U postgres -f sql/load.sql
+-- Only the 15 core tables are dropped and rebuilt. Other mart tables (trades, high-school flows) are left alone,
+-- but views built on these tables are dropped by CASCADE: rerun sql/trades.sql afterwards if you use it.
 CREATE SCHEMA IF NOT EXISTS mart;
 
-DROP TABLE IF EXISTS mart.dim_credential;
+DROP TABLE IF EXISTS mart.dim_credential CASCADE;
 CREATE TABLE mart.dim_credential (
   credlev integer,
   cred_label text
 );
 \copy mart.dim_credential FROM 'clean/dim_credential.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.dim_field;
+DROP TABLE IF EXISTS mart.dim_field CASCADE;
 CREATE TABLE mart.dim_field (
   cip4 text,
   title text,
@@ -18,14 +20,14 @@ CREATE TABLE mart.dim_field (
 );
 \copy mart.dim_field FROM 'clean/dim_field.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.dim_income_band;
+DROP TABLE IF EXISTS mart.dim_income_band CASCADE;
 CREATE TABLE mart.dim_income_band (
   band_id integer,
   label text
 );
 \copy mart.dim_income_band FROM 'clean/dim_income_band.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.dim_institution;
+DROP TABLE IF EXISTS mart.dim_institution CASCADE;
 CREATE TABLE mart.dim_institution (
   unitid integer,
   opeid6 text,
@@ -46,7 +48,7 @@ CREATE TABLE mart.dim_institution (
 );
 \copy mart.dim_institution FROM 'clean/dim_institution.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.dim_year;
+DROP TABLE IF EXISTS mart.dim_year CASCADE;
 CREATE TABLE mart.dim_year (
   acad_year integer,
   nc_unemp_rate numeric,
@@ -56,7 +58,7 @@ CREATE TABLE mart.dim_year (
 );
 \copy mart.dim_year FROM 'clean/dim_year.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_aid_debt;
+DROP TABLE IF EXISTS mart.fact_aid_debt CASCADE;
 CREATE TABLE mart.fact_aid_debt (
   unitid integer,
   acad_year integer,
@@ -70,7 +72,7 @@ CREATE TABLE mart.fact_aid_debt (
 );
 \copy mart.fact_aid_debt FROM 'clean/fact_aid_debt.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_aid_ipeds;
+DROP TABLE IF EXISTS mart.fact_aid_ipeds CASCADE;
 CREATE TABLE mart.fact_aid_ipeds (
   unitid integer,
   acad_year integer,
@@ -83,7 +85,7 @@ CREATE TABLE mart.fact_aid_ipeds (
 );
 \copy mart.fact_aid_ipeds FROM 'clean/fact_aid_ipeds.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_completion;
+DROP TABLE IF EXISTS mart.fact_completion CASCADE;
 CREATE TABLE mart.fact_completion (
   unitid integer,
   gr_file_year integer,
@@ -98,7 +100,7 @@ CREATE TABLE mart.fact_completion (
 );
 \copy mart.fact_completion FROM 'clean/fact_completion.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_completion_scorecard;
+DROP TABLE IF EXISTS mart.fact_completion_scorecard CASCADE;
 CREATE TABLE mart.fact_completion_scorecard (
   unitid integer,
   sc_data_year integer,
@@ -109,7 +111,7 @@ CREATE TABLE mart.fact_completion_scorecard (
 );
 \copy mart.fact_completion_scorecard FROM 'clean/fact_completion_scorecard.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_earnings_inst;
+DROP TABLE IF EXISTS mart.fact_earnings_inst CASCADE;
 CREATE TABLE mart.fact_earnings_inst (
   unitid integer,
   sc_data_year integer,
@@ -123,14 +125,14 @@ CREATE TABLE mart.fact_earnings_inst (
 );
 \copy mart.fact_earnings_inst FROM 'clean/fact_earnings_inst.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_field_outcomes;
+DROP TABLE IF EXISTS mart.fact_field_outcomes CASCADE;
 CREATE TABLE mart.fact_field_outcomes (
   unitid integer,
   cip4 text,
   credlev integer,
   fos_file text,
   pooled_completion_cohorts text,
-  first_cohort_year numeric,
+  first_cohort_year integer,
   ipedscount1 numeric,
   ipedscount2 numeric,
   debt_all_stgp_eval_n numeric,
@@ -145,13 +147,13 @@ CREATE TABLE mart.fact_field_outcomes (
   earn_mdn_hi_2yr numeric,
   earn_count_wne_1yr numeric,
   earn_mdn_1yr numeric,
-  earn_gt_threshold_1yr numeric,
+  earn_count_gt_hs_1yr numeric,
   earn_count_wne_4yr numeric,
   earn_mdn_4yr numeric,
-  earn_gt_threshold_4yr numeric,
+  earn_count_gt_hs_4yr numeric,
   earn_count_wne_5yr numeric,
   earn_mdn_5yr numeric,
-  earn_gt_threshold_5yr numeric,
+  earn_count_gt_hs_5yr numeric,
   earn_count_wne_7yr numeric,
   earn_mdn_7yr numeric,
   earn_in_state_1yr numeric,
@@ -160,14 +162,14 @@ CREATE TABLE mart.fact_field_outcomes (
 );
 \copy mart.fact_field_outcomes FROM 'clean/fact_field_outcomes.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_nc_unemployment_monthly;
+DROP TABLE IF EXISTS mart.fact_nc_unemployment_monthly CASCADE;
 CREATE TABLE mart.fact_nc_unemployment_monthly (
   date date,
   nc_unemp_rate numeric
 );
 \copy mart.fact_nc_unemployment_monthly FROM 'clean/fact_nc_unemployment_monthly.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_net_price;
+DROP TABLE IF EXISTS mart.fact_net_price CASCADE;
 CREATE TABLE mart.fact_net_price (
   unitid integer,
   acad_year integer,
@@ -179,7 +181,7 @@ CREATE TABLE mart.fact_net_price (
 );
 \copy mart.fact_net_price FROM 'clean/fact_net_price.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_price;
+DROP TABLE IF EXISTS mart.fact_price CASCADE;
 CREATE TABLE mart.fact_price (
   unitid integer,
   acad_year integer,
@@ -196,7 +198,7 @@ CREATE TABLE mart.fact_price (
 );
 \copy mart.fact_price FROM 'clean/fact_price.csv' WITH (FORMAT csv, HEADER true, NULL '')
 
-DROP TABLE IF EXISTS mart.fact_repayment;
+DROP TABLE IF EXISTS mart.fact_repayment CASCADE;
 CREATE TABLE mart.fact_repayment (
   unitid integer,
   acad_year integer,
@@ -215,3 +217,6 @@ ALTER TABLE mart.dim_year ADD PRIMARY KEY (acad_year);
 ALTER TABLE mart.dim_income_band ADD PRIMARY KEY (band_id);
 ALTER TABLE mart.dim_field ADD PRIMARY KEY (cip4);
 ALTER TABLE mart.dim_credential ADD PRIMARY KEY (credlev);
+
+-- analysis views
+\ir views.sql

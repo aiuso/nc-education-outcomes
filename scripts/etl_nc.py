@@ -19,8 +19,7 @@ import argparse, csv, datetime as dt, hashlib, io, re, sys, zipfile
 from pathlib import Path
 import pandas as pd
 
-SUPP = {"PrivacySuppressed", "PS", "NULL", "", "NA", "."}
-SUPP_PRIVACY = {"PrivacySuppressed", "PS"}  # newer Scorecard files write "PS"
+SUPP = {"PrivacySuppressed", "NULL", "", "NA", "."}
 LOG = []
 NOTES = []
 
@@ -53,7 +52,7 @@ def num(s):
 
 
 def supp(s):
-    return s.astype(str).str.strip().isin(SUPP_PRIVACY)
+    return s.astype(str).str.strip().eq("PrivacySuppressed")
 
 
 def upper_cols(df):
@@ -182,6 +181,9 @@ def field_of_study(scdir, out, nc_ids):
         else:
             t[c.lower()] = pd.NA
     t["suppressed_cols"] = pd.concat(sup, axis=1).apply(lambda r: ";".join(x for x in r if x), axis=1)
+    # EARN_GT_THRESHOLD_nYR in field-of-study files is a COUNT of graduates above the HS-grad threshold, not a share
+    t = t.rename(columns={c: c.replace("earn_gt_threshold_", "earn_count_gt_hs_") for c in t.columns if c.startswith("earn_gt_threshold_")})
+    t["suppressed_cols"] = t["suppressed_cols"].str.replace("earn_gt_threshold_", "earn_count_gt_hs_")
     t.to_csv(out / "clean/fact_field_outcomes.csv", index=False)
     dims = pd.DataFrame({"cip4": t["cip4"], "title": df["CIPDESC"].str.strip().str.rstrip(".")}).drop_duplicates("cip4").sort_values("cip4")
     dims["cip2"] = dims["cip4"].str[:2]
@@ -249,7 +251,8 @@ def sector(r):
         if "UNIVERSITY OF NORTH CAROLINA" in sysn: return "UNC System"
         if lvl == "2" or "COMMUNITY COLLEGE" in sysn: return "NCCCS"
         return "public other"
-    return {"2": "private nonprofit", "3": "for-profit"}.get(ctl, "unknown")
+    if sec == "99": return "not reported"
+    return {"2": "private nonprofit", "3": "for-profit"}.get(ctl, "not reported")
 
 
 def build_dim_institution(hd, out):
@@ -257,7 +260,11 @@ def build_dim_institution(hd, out):
     hd["uid"] = pd.to_numeric(hd["UNITID"].str.strip(), errors="coerce")
     hd = hd.dropna(subset=["uid"]).sort_values(["uid", "FILE_YEAR"])
     yrs = hd.groupby("uid")["FILE_YEAR"].agg(["min", "max"])
-    last = hd.drop_duplicates("uid", keep="last").set_index("uid").loc[yrs.index]
+    # prefer the latest year in which the school reported a control type (sector 99 rows carry -3 everywhere)
+    rep = hd[~hd["CONTROL"].astype(str).str.strip().isin(["-3", ""])]
+    last_rep = rep.drop_duplicates("uid", keep="last").set_index("uid")
+    last_any = hd.drop_duplicates("uid", keep="last").set_index("uid")
+    last = pd.concat([last_rep, last_any[~last_any.index.isin(last_rep.index)]]).loc[yrs.index]
     def g(c): return last[c].astype(str).str.strip() if c in last else pd.Series("", index=last.index)
     car = g("C21BASIC") if "C21BASIC" in last else g("C18BASIC")
     dim = pd.DataFrame({
