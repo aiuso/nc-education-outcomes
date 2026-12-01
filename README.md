@@ -1,6 +1,6 @@
 # NC degree warehouse: data files
 
-Data for "Is an NC degree still worth it? Cost, debt and earnings across three economic shocks".
+Data for "College in North Carolina: Is It Worth the Investment?"
 Built Nov 25 to 26, 2026. Every file here covers North Carolina institutions only. The join key is the IPEDS `unitid`.
 
 ## Folder layout
@@ -38,7 +38,7 @@ Conventions: money is **nominal** dollars. Convert to real 2024 dollars in views
 Sector rule: public schools whose IPEDS system name is "University of North Carolina" are UNC System. Other public 2-year schools are NCCCS. The UNC System Office is tagged `administrative unit`. Attributes come from the latest year in which the school reported a control type. 5 satellite or extension sites never did (IPEDS sector 99) and are tagged `not reported`.
 Check: 2024 has 138 degree-granting NC schools (16 UNC, 58 NCCCS, 50 private nonprofit, 12 for-profit, plus the System Office and 1 other public). Per-year counts are in `qa_nc_institution_counts.csv`.
 
-**dim_year** (1980-2026; key `acad_year`; 2008 means 2008-09). `nc_unemp_rate` is the July-to-June mean of NCUR; `cpi_u_avg` is the July-to-June mean of CPI-U. `cpi_factor_2024` is the calendar-2024 CPI average divided by `cpi_u_avg`, so multiply nominal dollars by it to get 2024 dollars. `shock` is dotcom (2001), great_recession (2008, 2009), covid (2020) or none. A year is left NULL until all 12 months exist.
+**dim_year** (1980-2026; key `acad_year`; 2008 means 2008-09). `nc_unemp_rate` is the July-to-June mean of NCUR; `cpi_u_avg` is the July-to-June mean of CPI-U. `cpi_factor_2024` is the calendar-2024 CPI average divided by `cpi_u_avg`, so multiply nominal dollars by it to get 2024 dollars. `shock` is dotcom (2001), great_recession (2008, 2009), covid (2020) or none; it is used only to shade recession years on the tuition chart (the shocks angle was dropped Nov 30, 2026). A year is left NULL until all 12 months exist.
 
 **dim_income_band** (`band_id` 1 to 5: $0-30k, $30-48k, $48-75k, $75-110k, $110k+). **dim_credential** (`credlev` 1 to 8, Scorecard labels). **dim_field** (337 CIP 4-digit codes in the NC field-of-study files). It has `title`, `cip2`, and `stem_flag_approx`, which is based only on the CIP 2-digit family. Swap in the DHS STEM list if you need a precise flag.
 

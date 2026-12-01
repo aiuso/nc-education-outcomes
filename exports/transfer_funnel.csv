@@ -1,0 +1,4 @@
+step,stage,per_100_students,source
+1,Start at an NC community college,100,
+2,Transfer to another college (within 3 years),15,"IPEDS GR transfer-out rate, first-time full-time, median of NCCCS colleges (Scorecard TRANS_L4)"
+3,Transfer to a 4-year school and finish (within 8 years),7,"Scorecard COMP_4YR_TRANS_YR8_RT, federal aid recipients, median of NCCCS colleges"

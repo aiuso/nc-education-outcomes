@@ -1,6 +1,6 @@
 # NC Degree Project: master index
 
-Everything for "Is an NC degree still worth it?" in one place. Links are relative to this folder, `Desktop\nc-data\output` on your PC, and also work on GitHub. Updated Nov 27, 2026.
+Everything for "College in North Carolina: Is It Worth the Investment?" in one place. Links are relative to this folder, `Desktop\nc-data\output` on your PC, and also work on GitHub. Updated Nov 27, 2026.
 
 ## Start here
 | What | Link |
@@ -67,3 +67,11 @@ Everything for "Is an NC degree still worth it?" in one place. Links are relativ
 | Raw downloads (all US schools, untouched) | `Desktop\nc-data\` on your PC (not in the repo) |
 - [scripts/state_tuition.py](scripts/state_tuition.py) — national IPEDS IC_AY + HD → median in-state tuition & fees by state, public 4-year (Carnegie 15–23), 2000-01 to 2023-24, 2024 dollars
 - [exports/state_tuition.csv](exports/state_tuition.csv) — output of the above, for the state heatmap (rank_cheapest: 1 = cheapest of 50 states + DC)
+- [scripts/worse_off.py](scripts/worse_off.py) — Q3: program earnings (4 yrs after completion) vs NC high-school-grad benchmark ($29,344, ED/ACS), plus DtE; certificates, associate, bachelor's
+- [exports/worse_off.csv](exports/worse_off.csv) — output of the above (status: Earns less than HS grad / High debt / Thin premium / OK; multi-campus chains collapsed)
+- [scripts/transfer_path.py](scripts/transfer_path.py) — Q5 transfer path: cost of 4 yrs UNC vs 2 NCCCS + 2 UNC; UNC 4/6/8-yr award rates first-time vs transfer-in (IPEDS OM2023); NCCCS transfer pipeline (Scorecard institution file, Nov 2026)
+- [exports/transfer_cost_paths.csv](exports/transfer_cost_paths.csv) · [exports/transfer_unc_outcomes.csv](exports/transfer_unc_outcomes.csv) · [exports/transfer_ncccs_pipeline.csv](exports/transfer_ncccs_pipeline.csv) · [exports/transfer_funnel.csv](exports/transfer_funnel.csv) — outputs of the above
+- [raw_nc/ipeds/om2023_nc.csv](raw_nc/ipeds/om2023_nc.csv) — NC rows of IPEDS Outcome Measures OM2023 (national file downloaded to csv/om2023.csv)
+- [raw_nc/scorecard/sc_inst_transfer_nc.csv](raw_nc/scorecard/sc_inst_transfer_nc.csv) — NC rows, transfer/outcome columns only, from Most-Recent-Cohorts-Institution.csv
+- [scripts/student_context.py](scripts/student_context.py) — context panel: undergrad enrollment and 2023-24 completions by sector; completions by major and credential
+- [exports/student_context_sector.csv](exports/student_context_sector.csv) · [exports/student_context_majors.csv](exports/student_context_majors.csv) — outputs of the above

@@ -1,0 +1,7 @@
+measure,band_id,family_income,ncccs_per_year,unc_per_year,path_4yr_unc,path_2plus2,savings,savings_pct
+Sticker tuition & fees (2023-24),0,Sticker price,2582.0,7362.0,29450.0,19890.0,9560.0,0.0
+Net price incl. living costs (2022-23),1,"$0-30,000",4938.0,7975.0,31900.0,25827.0,6073.0,0.0
+Net price incl. living costs (2022-23),2,"$30,001-48,000",5498.0,9540.0,38162.0,30077.0,8085.0,0.0
+Net price incl. living costs (2022-23),3,"$48,001-75,000",6331.0,13708.0,54834.0,40079.0,14755.0,0.0
+Net price incl. living costs (2022-23),4,"$75,001-110,000",7773.0,20018.0,80074.0,55583.0,24491.0,0.0
+Net price incl. living costs (2022-23),5,"$110,001+",11904.0,21751.0,87004.0,67310.0,19694.0,0.0
